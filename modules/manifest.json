@@ -1,0 +1,162 @@
+[
+  {
+    "file": "baseline.wasm",
+    "variant": "A",
+    "depth": 0,
+    "nblocks": 0,
+    "bytes": 107,
+    "sha256": "5403d1cd5cedca3d610c980036e6e15cd64e243d80894a08f6d514f5fe7bc51f",
+    "validated": true,
+    "exports": [
+      "memory",
+      "instantiate",
+      "execute",
+      "query",
+      "interface_version_8"
+    ]
+  },
+  {
+    "file": "A-S.wasm",
+    "variant": "A",
+    "depth": 256,
+    "nblocks": 256,
+    "bytes": 1645,
+    "sha256": "e423baf123170af0c5b5ef09e68e787df196a55ed670dddcf7be84beb77508cb",
+    "validated": true,
+    "exports": [
+      "memory",
+      "instantiate",
+      "execute",
+      "query",
+      "interface_version_8"
+    ]
+  },
+  {
+    "file": "B-S.wasm",
+    "variant": "B",
+    "depth": 256,
+    "nblocks": 256,
+    "bytes": 1645,
+    "sha256": "89ff50a3aec90e3e087f2b6a1a4b3f39878331cc565a6c4f77b5ad6a6777c37a",
+    "validated": true,
+    "exports": [
+      "memory",
+      "instantiate",
+      "execute",
+      "query",
+      "interface_version_8"
+    ]
+  },
+  {
+    "file": "C-S.wasm",
+    "variant": "C",
+    "depth": 256,
+    "nblocks": 256,
+    "bytes": 2413,
+    "sha256": "b606d524c5d73d82eec121056cd673bcdbbcacde02ffdb23fcd37a66d4dc0cce",
+    "validated": true,
+    "exports": [
+      "memory",
+      "instantiate",
+      "execute",
+      "query",
+      "interface_version_8"
+    ]
+  },
+  {
+    "file": "A-M.wasm",
+    "variant": "A",
+    "depth": 1024,
+    "nblocks": 4096,
+    "bytes": 15469,
+    "sha256": "bcd41da6a6af6e6419318d5915fc0c64d1ff681c312610246aa008877b604f42",
+    "validated": true,
+    "exports": [
+      "memory",
+      "instantiate",
+      "execute",
+      "query",
+      "interface_version_8"
+    ]
+  },
+  {
+    "file": "B-M.wasm",
+    "variant": "B",
+    "depth": 1024,
+    "nblocks": 4096,
+    "bytes": 15469,
+    "sha256": "5acd743d7ccfd6067989ac662e40259ffca2c63fc75f032d9b5546fe6536c7e5",
+    "validated": true,
+    "exports": [
+      "memory",
+      "instantiate",
+      "execute",
+      "query",
+      "interface_version_8"
+    ]
+  },
+  {
+    "file": "C-M.wasm",
+    "variant": "C",
+    "depth": 1024,
+    "nblocks": 4096,
+    "bytes": 27759,
+    "sha256": "adc21679578b77b21258d03301aafb9cde807aec1df22c7ec21ff0a7e2b2c47c",
+    "validated": true,
+    "exports": [
+      "memory",
+      "instantiate",
+      "execute",
+      "query",
+      "interface_version_8"
+    ]
+  },
+  {
+    "file": "A-L.wasm",
+    "variant": "A",
+    "depth": 2048,
+    "nblocks": 16384,
+    "bytes": 55407,
+    "sha256": "69cd382220dbaa334993a6f9b0f601dfbb14b3cf00ca7d78187983bf6bdad49a",
+    "validated": true,
+    "exports": [
+      "memory",
+      "instantiate",
+      "execute",
+      "query",
+      "interface_version_8"
+    ]
+  },
+  {
+    "file": "B-L.wasm",
+    "variant": "B",
+    "depth": 2048,
+    "nblocks": 16384,
+    "bytes": 55407,
+    "sha256": "8780faa78bd2bc0ba9e503eb1cf1d3067e6e804c709e9f86acfc33a285975307",
+    "validated": true,
+    "exports": [
+      "memory",
+      "instantiate",
+      "execute",
+      "query",
+      "interface_version_8"
+    ]
+  },
+  {
+    "file": "C-L.wasm",
+    "variant": "C",
+    "depth": 2048,
+    "nblocks": 16384,
+    "bytes": 104559,
+    "sha256": "c0fb7f80c13d947b828809ffe7f6782ca329b372c65d761d78d6ac615dcf01de",
+    "validated": true,
+    "exports": [
+      "memory",
+      "instantiate",
+      "execute",
+      "query",
+      "interface_version_8"
+    ]
+  }
+]

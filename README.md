@@ -1,0 +1,54 @@
+# H-FD-01 PoC — Wasmer Singlepass compile-time DoS via MsgStoreCode (GHSA-w8cf-q8hp-4933)
+
+White-hat PoC, test chain ONLY. No mainnet, no live-chain contact, no funds,
+no submission to any team. Single-node throwaway chain (`fetchd-poc-1`) plus an
+isolated wasmer compile bench, both on the GitHub Actions runner.
+
+## Question
+Live fetchd `v0.15.2-rc0` bundles wasmvm `v3.0.10-rc.4` (private fork, tag
+deleted) — its Wasmer version cannot be verified from public sources.
+`code_upload_access` live = Everybody (verified by coordinator, ABCI query).
+If the live binary's Singlepass is ≤7.5.0, a small crafted Wasm upload stalls
+block production (Terra Classic precedent: ~8 uploads → one 616 s block;
+dozens of copies → up to 37 min/block). If it is 7.6.0, uploads compile fast.
+
+## Files
+- `gen_wasm.py` — pure-Python generator + structural validator (no execution).
+  10 modules in `modules/` (+ `manifest.json` with SHA-256):
+  - `baseline.wasm` (107 B) — minimal valid contract, D=0/N=0.
+  - Variants A (sequential empty blocks), B (nested blocks), C (blocks with
+    inner const+drop), sizes S (D=256,N=256), M (D=1024,N=4096),
+    L (D=2048,N=16384). A-M 15 KB, C-L 104 KB — "a few kilobytes" scale.
+- `run_chain.sh` — pulls `fetchai/fetchd:v0.15.2-rc0-8c9efb4-musl` (the exact
+  live binary), extracts `/usr/bin/fetchd`, inits a single-node chain
+  (timeout_commit 500 ms, zero gas prices), stores baseline then triggers
+  ascending, measuring broadcast wall time (CheckTx compile) + inclusion wall
+  time (DeliverTx compile) + block-time gap. Stops at first stall (>60 s
+  inclusion/gap, or broadcast/inclusion timeout 300 s).
+- `run_bench.sh` + `bench/bench75|76/` — isolated control: compile every module
+  with `wasmer-compiler-singlepass` 7.5.0 (vulnerable) vs 7.6.0 (fixed),
+  reporting `compile_ms` per module.
+- `.github/workflows/hfd01-poc.yml` — two parallel jobs (`wasmer-bench`,
+  `chain-test`), `workflow_dispatch` with `max_size` input (S/M/L).
+
+## Verdict rule
+- Any trigger store with block-time gap or inclusion wall in MINUTES (or a
+  300 s timeout / chain stall) → **CONFIRM** (Critical liveness).
+- All trigger stores fast (<a few seconds, like baseline) AND bench shows
+  7.5.0 slow / 7.6.0 fast → **GUGUR already_fixed**.
+- Runner/infra failure, module rejected by validation, or bench+chain
+  disagreeing without explanation → **[U]** with tried-solutions trail.
+
+## Runs (max 3 per task budget)
+| Run | Date (WIB) | Workflow run | Result |
+|-----|-----------|--------------|--------|
+| 1 | _pending_ | _pending_ | _pending_ |
+
+## Notes / deviations from live
+- Test chain `consensus_params.block.max_gas` is the CometBFT default (-1,
+  unlimited); live fetchhub max_gas is 6,000,000. This only removes a gas cap
+  that could mask the wall-time effect; the measured quantity is wall time,
+  not gas. The Terra precedent filled a 100M gas limit, so the effect is not
+  gas-dependent.
+- Zero gas prices on the test chain only (no funds at risk, no real fees).
+- The `wasmer-bench` job is a control, not the verdict: the chain test decides.

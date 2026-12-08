@@ -1,0 +1,8 @@
+[package]
+name = "wasmer-bench"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+wasmer = "=7.6.0"
+wasmer-compiler-singlepass = "=7.6.0"

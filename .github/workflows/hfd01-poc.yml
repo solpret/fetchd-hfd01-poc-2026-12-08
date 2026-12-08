@@ -1,0 +1,62 @@
+name: H-FD-01 PoC — fetchd Singlepass compile-time DoS (test chain only)
+
+# White-hat PoC for H-FD-01 (GHSA-w8cf-q8hp-4933). Runs ONLY a throwaway
+# single-node local chain + an isolated wasmer compile bench on the runner.
+# No mainnet, no live chain contact, no funds, no submission to any team.
+# Run 1 of max 3 (task budget).
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_size:
+        description: "Max trigger size on chain (S/M/L)"
+        required: false
+        default: "L"
+        type: choice
+        options: [S, M, L]
+
+jobs:
+  wasmer-bench:
+    name: "Singlepass compile bench (7.5.0 vs 7.6.0)"
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+      - name: Regenerate modules (determinism check)
+        run: |
+          python3 gen_wasm.py
+          git diff --exit-code -- modules/ || (echo "ERROR: regenerated modules differ from committed ones"; exit 1)
+      - name: Run bench
+        run: bash run_bench.sh
+      - name: Upload bench results
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wasmer-bench-results
+          path: |
+            bench-results.jsonl
+            bench/bench-7.5.0.jsonl
+            bench/bench-7.6.0.jsonl
+
+  chain-test:
+    name: "Single-node fetchd chain (image v0.15.2-rc0)"
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      MAX_SIZE: ${{ inputs.max_size }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run chain PoC
+        run: bash run_chain.sh
+      - name: Upload chain results
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chain-test-results
+          path: |
+            results.jsonl
+            node.log
+            version-long.txt
+            wasm-params.json
