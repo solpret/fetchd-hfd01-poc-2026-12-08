@@ -1,0 +1,23 @@
+name: Bench compile check (validation only — not a PoC run)
+
+# Compile-only validation for the wasmer bench crates (bench75/bench76).
+# Triggered manually before PoC run 3 to verify the E0277 fix compiles.
+# No chain, no bench execution, no PoC verdict — cargo check only.
+# Does NOT count against the max-3 PoC run budget (hfd01-poc.yml).
+
+on:
+  workflow_dispatch:
+
+jobs:
+  cargo-check:
+    name: "cargo check bench75 + bench76"
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+      - name: cargo check bench75 (wasmer 7.5.0)
+        run: cargo check --manifest-path bench/bench75/Cargo.toml
+      - name: cargo check bench76 (wasmer 7.6.0)
+        run: cargo check --manifest-path bench/bench76/Cargo.toml

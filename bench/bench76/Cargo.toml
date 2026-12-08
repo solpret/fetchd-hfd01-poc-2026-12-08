@@ -4,5 +4,5 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-wasmer = "=7.6.0"
+wasmer = { version = "=7.6.0", features = ["singlepass"] }
 wasmer-compiler-singlepass = "=7.6.0"
