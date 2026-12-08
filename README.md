@@ -42,7 +42,7 @@ dozens of copies → up to 37 min/block). If it is 7.6.0, uploads compile fast.
 ## Runs (max 3 per task budget)
 | Run | Date (WIB) | Workflow run | Result |
 |-----|-----------|--------------|--------|
-| 1 | _pending_ | _pending_ | _pending_ |
+| 1 | 8 Des 2026 ~20:29–20:38 | [48070670621](https://github.com/solpret/fetchd-hfd01-poc-2026-12-08/actions/runs/48070670621) | **[U] — setup gagal, 0 bukti.** chain-test GAGAL 2m16s exit 2: node tidak start (`invalid coin denomination: got afet, expected stake` — `bond_denom` genesis tidak diubah ke `afet`). wasmer-bench "sukses" 8m43s tapi 0 baris hasil (path modul `../modules/` salah dari `bench/bench75`, harus `../../modules/`; pipeline `| tee` menelan exit code cargo). Bukti: `runs/run1-2026-12-08/`. Perbaikan diusulkan di berkas vonis §4; run 2 menunggu keputusan koordinator. |
 
 ## Notes / deviations from live
 - Test chain `consensus_params.block.max_gas` is the CometBFT default (-1,

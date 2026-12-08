@@ -1,0 +1,153 @@
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517af0, icahost}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517cf0, capability}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003516ec0, staking}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517190, feegrant}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517370, epochs}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517b60, params}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517270, circuit}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc0035172a0, nft}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517210, evidence}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517180, upgrade}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517290, authz}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc0035172b0, group}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517380, protocolpool}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003516eb0, bank}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003516f80, distribution}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003516ea0, acc}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517ac0, transfer}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517d00, liquid}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517b10, icacontroller}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517b40, tokenfactory}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003516f00, mint}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517150, gov}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc0035174c0, ibc}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517090, slashing}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517170, consensus}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003517ad0, wasm}" [36mversion=[0m1
+[90m1:29PM[0m [32mINF[0m [1mstarting node with ABCI CometBFT in-process[0m [36mmodule=[0mserver
+[90m1:29PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mmultiAppConn [36mmodule=[0mproxy [36mmsg=[0m"Starting multiAppConn service"
+[90m1:29PM[0m [32mINF[0m [1mservice start[0m [36mconnection=[0mquery [36mimpl=[0mlocalClient [36mmodule=[0mabci-client [36mmsg=[0m"Starting localClient service"
+[90m1:29PM[0m [32mINF[0m [1mservice start[0m [36mconnection=[0msnapshot [36mimpl=[0mlocalClient [36mmodule=[0mabci-client [36mmsg=[0m"Starting localClient service"
+[90m1:29PM[0m [32mINF[0m [1mservice start[0m [36mconnection=[0mmempool [36mimpl=[0mlocalClient [36mmodule=[0mabci-client [36mmsg=[0m"Starting localClient service"
+[90m1:29PM[0m [32mINF[0m [1mservice start[0m [36mconnection=[0mconsensus [36mimpl=[0mlocalClient [36mmodule=[0mabci-client [36mmsg=[0m"Starting localClient service"
+[90m1:29PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mEventBus [36mmodule=[0mevents [36mmsg=[0m"Starting EventBus service"
+[90m1:29PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mPubSub [36mmodule=[0mpubsub [36mmsg=[0m"Starting PubSub service"
+[90m1:29PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mIndexerService [36mmodule=[0mtxindex [36mmsg=[0m"Starting IndexerService service"
+[90m1:29PM[0m [32mINF[0m [1mABCI Handshake App Info[0m [36mhash=[0mE3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855 [36mheight=[0m0 [36mmodule=[0mconsensus [36mprotocol-version=[0m0 [36msoftware-version=[0mv0.15.2-rc0-0-g8c9efb4
+[90m1:29PM[0m [32mINF[0m [1mABCI Replay Blocks[0m [36mappHeight=[0m0 [36mmodule=[0mconsensus [36mstateHeight=[0m0 [36mstoreHeight=[0m0
+[90m1:29PM[0m [32mINF[0m [1mInitChain[0m [36mchainID=[0mfetchd-poc-1 [36minitialHeight=[0m1 [36mmodule=[0mbaseapp
+[90m1:29PM[0m [32mINF[0m [1minitializing blockchain state from genesis.json[0m [36mmodule=[0mbaseapp
+[90m1:29PM[0m [32mINF[0m [1mClosing application.db[0m [36mmodule=[0mbaseapp
+[90m1:29PM[0m [32mINF[0m [1mClosing snapshots/metadata.db[0m [36mmodule=[0mbaseapp
+panic: failed to execute DeliverTx for '{
+	          "body": {
+	            "messages": [
+	              {
+	                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+	                "description": {
+	                  "moniker": "testnode",
+	                  "identity": "",
+	                  "website": "",
+	                  "security_contact": "",
+	                  "details": ""
+	                },
+	                "commission": {
+	                  "rate": "0.100000000000000000",
+	                  "max_rate": "0.200000000000000000",
+	                  "max_change_rate": "0.010000000000000000"
+	                },
+	                "min_self_delegation": "1000000000000000000",
+	                "delegator_address": "",
+	                "validator_address": "fetchvaloper1ydqzqega80hjtpges3jkvj7thvv0e3gpkdt4wx",
+	                "pubkey": {
+	                  "@type": "/cosmos.crypto.ed25519.PubKey",
+	                  "key": "YwovxGckfzP6Hng7SP7Oe4GUbQ98ftriHXhKMPEqgZI="
+	                },
+	                "value": {
+	                  "denom": "afet",
+	                  "amount": "1000000000000000000000"
+	                }
+	              }
+	            ],
+	            "memo": "8e4a40b2a3fc84672feddccb2505b9d2a3ca2f21@10.1.0.54:26656",
+	            "timeout_height": "0",
+	            "unordered": false,
+	            "timeout_timestamp": null,
+	            "extension_options": [],
+	            "non_critical_extension_options": []
+	          },
+	          "auth_info": {
+	            "signer_infos": [
+	              {
+	                "public_key": {
+	                  "@type": "/cosmos.crypto.secp256k1.PubKey",
+	                  "key": "A3v1XN1hyyXpw+SP3QTk/XM6sqfa6TwYpKppJ49AxICH"
+	                },
+	                "mode_info": {
+	                  "single": {
+	                    "mode": "SIGN_MODE_DIRECT"
+	                  }
+	                },
+	                "sequence": "0"
+	              }
+	            ],
+	            "fee": {
+	              "amount": [],
+	              "gas_limit": "200000",
+	              "payer": "",
+	              "granter": ""
+	            },
+	            "tip": null
+	          },
+	          "signatures": [
+	            "3O615zNdgzTwl2G22vjqmb/1Bx2EHhSozTb8O396Vhp0minKuZC6tvDqdEXwGcqgjTgERPEjhM8NnmudOQXV8Q=="
+	          ]
+	        }': failed to execute message; message index: 0: invalid coin denomination: got afet, expected stake: invalid request
+
+goroutine 1 [running]:
+github.com/cosmos/cosmos-sdk/x/genutil.AppModule.InitGenesis({{_}, {_, _}, {_, _}, {_, _}, {_, _}}, {{0x720019f7cff8, ...}, ...}, ...)
+	github.com/cosmos/cosmos-sdk@v0.53.7/x/genutil/module.go:108 +0x15f
+github.com/cosmos/cosmos-sdk/types/module.(*Manager).InitGenesis(_, {{0x720019f7cff8, 0x72001c895f00}, {0x720019fa6b40, 0xc005c54ac0}, {{0x0, 0x0}, {0xc004c05c40, 0xc}, 0x0, ...}, ...}, ...)
+	github.com/cosmos/cosmos-sdk@v0.53.7/types/module/module.go:511 +0x859
+github.com/fetchai/fetchd/app.(*App).InitChainer(_, {{0x720019f7cff8, 0x72001c895f00}, {0x720019fa6b40, 0xc005c54ac0}, {{0x0, 0x0}, {0xc004c05c40, 0xc}, 0x0, ...}, ...}, ...)
+	github.com/fetchai/fetchd/app/app.go:1078 +0x185
+github.com/cosmos/cosmos-sdk/baseapp.(*BaseApp).InitChain(0xc0029066c8, 0xc0048519d0)
+	github.com/cosmos/cosmos-sdk@v0.53.7/baseapp/abci.go:106 +0x682
+github.com/cosmos/cosmos-sdk/server.cometABCIWrapper.InitChain(...)
+	github.com/cosmos/cosmos-sdk@v0.53.7/server/cmt_abci.go:32
+github.com/cometbft/cometbft/abci/client.(*localClient).InitChain(0x9000014a3a37b?, {0x720019f7d500?, 0x72001c895f00?}, 0x70?)
+	github.com/cometbft/cometbft@v0.38.26/abci/client/local_client.go:120 +0xc8
+github.com/cometbft/cometbft/proxy.(*appConnConsensus).InitChain(0xc005c465e8, {0x720019f7d500, 0x72001c895f00}, 0xc0048519d0)
+	github.com/cometbft/cometbft@v0.38.26/proxy/app_conn.go:78 +0x157
+github.com/cometbft/cometbft/consensus.(*Handshaker).ReplayBlocksWithContext(_, {_, _}, {{{0xb, 0x0}, {0x72001807dcab, 0x7}}, {0xc004c05c40, 0xc}, 0x1, ...}, ...)
+	github.com/cometbft/cometbft@v0.38.26/consensus/replay.go:336 +0xfc4
+github.com/cometbft/cometbft/consensus.(*Handshaker).HandshakeWithContext(0xc0062dd900, {0x720019f7d458, 0xc0050fd5e0}, {0x720019fad3a8, 0xc004a36380})
+	github.com/cometbft/cometbft@v0.38.26/consensus/replay.go:274 +0x425
+github.com/cometbft/cometbft/node.doHandshake({_, _}, {_, _}, {{{0xb, 0x0}, {0x72001807dcab, 0x7}}, {0xc004c05c40, 0xc}, ...}, ...)
+	github.com/cometbft/cometbft@v0.38.26/node/setup.go:186 +0x18b
+github.com/cometbft/cometbft/node.NewNodeWithContext({0x720019f7d458, 0xc0050fd5e0}, 0xc002033cc0, {0x720019f55d90, 0xc001aee320}, 0xc004c486d0, {0x720019f24ea0, 0xc003019bf0}, 0xc002c344c0, 0x720019f092d0, ...)
+	github.com/cometbft/cometbft@v0.38.26/node/node.go:358 +0x64d
+github.com/cosmos/cosmos-sdk/server.startCmtNode({0x720019f7d458, 0xc0050fd5e0}, 0xc002033cc0, {0x720019fd4cd0, 0xc0043bf008}, 0xc0032e8da0)
+	github.com/cosmos/cosmos-sdk@v0.53.7/server/start.go:376 +0x3ab
+github.com/cosmos/cosmos-sdk/server.startInProcess(_, {{{0x7fff7e53aadb, 0x5}, 0x0, {0xc003573638, 0x7}, {0x7200180fc679, 0x1}, {0x7200180fc679, 0x1}, ...}, ...}, ...)
+	github.com/cosmos/cosmos-sdk@v0.53.7/server/start.go:322 +0x17a
+github.com/cosmos/cosmos-sdk/server.start(_, {{0x0, 0x0, 0x0}, {0x720019fb1b90, 0xc00132a960}, 0x0, 0x0, {0x0, 0x0}, ...}, ...)
+	github.com/cosmos/cosmos-sdk@v0.53.7/server/start.go:239 +0x2db
+github.com/cosmos/cosmos-sdk/server.StartCmdWithOptions.func1.1()
+	github.com/cosmos/cosmos-sdk@v0.53.7/server/start.go:197 +0x7f
+github.com/cosmos/cosmos-sdk/server.wrapCPUProfile(0xc0032e8da0, 0xc0000919d0)
+	github.com/cosmos/cosmos-sdk@v0.53.7/server/start.go:582 +0x1b0
+github.com/cosmos/cosmos-sdk/server.StartCmdWithOptions.func1(0xc00372d508, {0xc0013a5440?, 0x0?, 0x9?})
+	github.com/cosmos/cosmos-sdk@v0.53.7/server/start.go:196 +0x252
+github.com/spf13/cobra.(*Command).execute(0xc00372d508, {0xc0013a5320, 0x9, 0x9})
+	github.com/spf13/cobra@v1.10.2/command.go:1015 +0xb02
+github.com/spf13/cobra.(*Command).ExecuteC(0xc0023a2c08)
+	github.com/spf13/cobra@v1.10.2/command.go:1148 +0x465
+github.com/spf13/cobra.(*Command).Execute(...)
+	github.com/spf13/cobra@v1.10.2/command.go:1071
+github.com/spf13/cobra.(*Command).ExecuteContext(...)
+	github.com/spf13/cobra@v1.10.2/command.go:1064
+github.com/cosmos/cosmos-sdk/server/cmd.Execute(0xc0023a2c08, {0x0, 0x0}, {0xc00146a780, 0x51})
+	github.com/cosmos/cosmos-sdk@v0.53.7/server/cmd/execute.go:34 +0x187
+main.main()
+	github.com/fetchai/fetchd/cmd/fetchd/main.go:13 +0x2a

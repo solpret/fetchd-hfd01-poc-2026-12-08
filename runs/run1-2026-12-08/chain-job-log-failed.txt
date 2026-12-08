@@ -1,0 +1,106 @@
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	﻿2026-12-08T13:29:25.8084797Z ##[group]Run bash run_chain.sh
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:25.8086394Z ^[[36;1mbash run_chain.sh^[[0m
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:25.8125019Z shell: /usr/bin/bash -e {0}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:25.8126256Z env:
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:25.8127179Z   MAX_SIZE: L
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:25.8128152Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:25.8286024Z [13:29:25] pulling fetchai/fetchd:v0.15.2-rc0-8c9efb4-musl
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:28.3723766Z Digest: sha256:214f4fec569baea127760d2cadcd963f0a9c51ddc2df220a8cb6adb27896f349
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:28.3728134Z Status: Downloaded newer image for fetchai/fetchd:v0.15.2-rc0-8c9efb4-musl
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:28.3732357Z docker.io/fetchai/fetchd:v0.15.2-rc0-8c9efb4-musl
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.4917277Z [13:29:29] binary: /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/fetchd: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), static-pie linked, Bu
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6867943Z build_deps:
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6868497Z - cel.dev/expr@v0.25.1
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6869099Z - cloud.google.com/go@v0.120.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6869770Z - cloud.google.com/go/auth@v0.16.4
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6870337Z - cloud.google.com/go/auth/oauth2adapt@v0.2.8
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6870988Z - cloud.google.com/go/compute/metadata@v0.9.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6871608Z - cloud.google.com/go/iam@v1.5.2
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6872138Z - cloud.google.com/go/monitoring@v1.24.2
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6872705Z - cloud.google.com/go/storage@v1.50.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6873617Z - cosmossdk.io/api@v0.9.2 => github.com/fetchai/cosmos-sdk/api@v0.0.0-20260511202058-5a24a3348e83
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6875082Z - cosmossdk.io/client/v2@v2.0.0-beta.9
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6875946Z - cosmossdk.io/collections@v1.4.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6876470Z - cosmossdk.io/core@v0.11.3
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6876957Z - cosmossdk.io/depinject@v1.2.1
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6877692Z - cosmossdk.io/errors@v1.1.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6878182Z - cosmossdk.io/log@v1.6.1
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6878690Z - cosmossdk.io/math@v1.5.3
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6879159Z - cosmossdk.io/schema@v1.1.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6879668Z - cosmossdk.io/store@v1.1.2
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6880167Z - cosmossdk.io/tools/confix@v0.1.2
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6880701Z - cosmossdk.io/x/circuit@v0.1.1
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6881206Z - cosmossdk.io/x/evidence@v0.2.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6881691Z - cosmossdk.io/x/feegrant@v0.2.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6882157Z - cosmossdk.io/x/nft@v0.2.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6882621Z - cosmossdk.io/x/tx@v0.14.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6883113Z - cosmossdk.io/x/upgrade@v0.2.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6883625Z - filippo.io/edwards25519@v1.1.1
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6884600Z - github.com/99designs/keyring@v1.2.2 => github.com/cosmos/keyring@v1.2.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6886916Z - github.com/CosmWasm/wasmd@v0.61.11 => github.com/fetchai/cosmos-wasmd-priv-dec-1-2026@v0.61.17-rc.4
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:29.6888291Z - github.com/CosmWasm/wasmvm/v3@v3.0.10-rc.4 => github.com/fetchai/cosmos-wasmvm-priv-dec-1-2026/v3@v3.0.10-rc.4
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:30.2357833Z [13:29:30] tester: fetch1ydqzqega80hjtpges3jkvj7thvv0e3gpnf5kap
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:30.9625436Z File at /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/config/genesis.json is a valid genesis file
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:29:30.9719595Z [13:29:30] starting node
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3658298Z [13:31:37] FATAL: chain did not start
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3683532Z 	            "fee": {
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3684299Z 	              "amount": [],
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3684728Z 	              "gas_limit": "200000",
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3685167Z 	              "payer": "",
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3685554Z 	              "granter": ""
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3685931Z 	            },
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3686250Z 	            "tip": null
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3686605Z 	          },
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3686937Z 	          "signatures": [
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3687810Z 	            "3O615zNdgzTwl2G22vjqmb/1Bx2EHhSozTb8O396Vhp0minKuZC6tvDqdEXwGcqgjTgERPEjhM8NnmudOQXV8Q=="
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3688699Z 	          ]
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3689510Z 	        }': failed to execute message; message index: 0: invalid coin denomination: got afet, expected stake: invalid request
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3691195Z 
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3691303Z goroutine 1 [running]:
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3691820Z github.com/cosmos/cosmos-sdk/x/genutil.AppModule.InitGenesis({{_}, {_, _}, {_, _}, {_, _}, {_, _}}, {{0x720019f7cff8, ...}, ...}, ...)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3692473Z 	github.com/cosmos/cosmos-sdk@v0.53.7/x/genutil/module.go:108 +0x15f
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3693302Z github.com/cosmos/cosmos-sdk/types/module.(*Manager).InitGenesis(_, {{0x720019f7cff8, 0x72001c895f00}, {0x720019fa6b40, 0xc005c54ac0}, {{0x0, 0x0}, {0xc004c05c40, 0xc}, 0x0, ...}, ...}, ...)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3695178Z 	github.com/cosmos/cosmos-sdk@v0.53.7/types/module/module.go:511 +0x859
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3696452Z github.com/fetchai/fetchd/app.(*App).InitChainer(_, {{0x720019f7cff8, 0x72001c895f00}, {0x720019fa6b40, 0xc005c54ac0}, {{0x0, 0x0}, {0xc004c05c40, 0xc}, 0x0, ...}, ...}, ...)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3697180Z 	github.com/fetchai/fetchd/app/app.go:1078 +0x185
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3697643Z github.com/cosmos/cosmos-sdk/baseapp.(*BaseApp).InitChain(0xc0029066c8, 0xc0048519d0)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3698173Z 	github.com/cosmos/cosmos-sdk@v0.53.7/baseapp/abci.go:106 +0x682
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3698625Z github.com/cosmos/cosmos-sdk/server.cometABCIWrapper.InitChain(...)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3699053Z 	github.com/cosmos/cosmos-sdk@v0.53.7/server/cmt_abci.go:32
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3699683Z github.com/cometbft/cometbft/abci/client.(*localClient).InitChain(0x9000014a3a37b?, {0x720019f7d500?, 0x72001c895f00?}, 0x70?)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3700380Z 	github.com/cometbft/cometbft@v0.38.26/abci/client/local_client.go:120 +0xc8
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3701058Z github.com/cometbft/cometbft/proxy.(*appConnConsensus).InitChain(0xc005c465e8, {0x720019f7d500, 0x72001c895f00}, 0xc0048519d0)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3701699Z 	github.com/cometbft/cometbft@v0.38.26/proxy/app_conn.go:78 +0x157
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3702427Z github.com/cometbft/cometbft/consensus.(*Handshaker).ReplayBlocksWithContext(_, {_, _}, {{{0xb, 0x0}, {0x72001807dcab, 0x7}}, {0xc004c05c40, 0xc}, 0x1, ...}, ...)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3703180Z 	github.com/cometbft/cometbft@v0.38.26/consensus/replay.go:336 +0xfc4
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3704105Z github.com/cometbft/cometbft/consensus.(*Handshaker).HandshakeWithContext(0xc0062dd900, {0x720019f7d458, 0xc0050fd5e0}, {0x720019fad3a8, 0xc004a36380})
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3704950Z 	github.com/cometbft/cometbft@v0.38.26/consensus/replay.go:274 +0x425
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3705558Z github.com/cometbft/cometbft/node.doHandshake({_, _}, {_, _}, {{{0xb, 0x0}, {0x72001807dcab, 0x7}}, {0xc004c05c40, 0xc}, ...}, ...)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3706145Z 	github.com/cometbft/cometbft@v0.38.26/node/setup.go:186 +0x18b
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3707041Z github.com/cometbft/cometbft/node.NewNodeWithContext({0x720019f7d458, 0xc0050fd5e0}, 0xc002033cc0, {0x720019f55d90, 0xc001aee320}, 0xc004c486d0, {0x720019f24ea0, 0xc003019bf0}, 0xc002c344c0, 0x720019f092d0, ...)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3707926Z 	github.com/cometbft/cometbft@v0.38.26/node/node.go:358 +0x64d
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3708589Z github.com/cosmos/cosmos-sdk/server.startCmtNode({0x720019f7d458, 0xc0050fd5e0}, 0xc002033cc0, {0x720019fd4cd0, 0xc0043bf008}, 0xc0032e8da0)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3709254Z 	github.com/cosmos/cosmos-sdk@v0.53.7/server/start.go:376 +0x3ab
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3709979Z github.com/cosmos/cosmos-sdk/server.startInProcess(_, {{{0x7fff7e53aadb, 0x5}, 0x0, {0xc003573638, 0x7}, {0x7200180fc679, 0x1}, {0x7200180fc679, 0x1}, ...}, ...}, ...)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3710698Z 	github.com/cosmos/cosmos-sdk@v0.53.7/server/start.go:322 +0x17a
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3711288Z github.com/cosmos/cosmos-sdk/server.start(_, {{0x0, 0x0, 0x0}, {0x720019fb1b90, 0xc00132a960}, 0x0, 0x0, {0x0, 0x0}, ...}, ...)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3711879Z 	github.com/cosmos/cosmos-sdk@v0.53.7/server/start.go:239 +0x2db
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3712309Z github.com/cosmos/cosmos-sdk/server.StartCmdWithOptions.func1.1()
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3712735Z 	github.com/cosmos/cosmos-sdk@v0.53.7/server/start.go:197 +0x7f
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3713200Z github.com/cosmos/cosmos-sdk/server.wrapCPUProfile(0xc0032e8da0, 0xc0000919d0)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3786034Z 	github.com/cosmos/cosmos-sdk@v0.53.7/server/start.go:582 +0x1b0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3786664Z github.com/cosmos/cosmos-sdk/server.StartCmdWithOptions.func1(0xc00372d508, {0xc0013a5440?, 0x0?, 0x9?})
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3787303Z 	github.com/cosmos/cosmos-sdk@v0.53.7/server/start.go:196 +0x252
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3787846Z github.com/spf13/cobra.(*Command).execute(0xc00372d508, {0xc0013a5320, 0x9, 0x9})
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3788319Z 	github.com/spf13/cobra@v1.10.2/command.go:1015 +0xb02
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3788689Z github.com/spf13/cobra.(*Command).ExecuteC(0xc0023a2c08)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3789038Z 	github.com/spf13/cobra@v1.10.2/command.go:1148 +0x465
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3789362Z github.com/spf13/cobra.(*Command).Execute(...)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3789709Z 	github.com/spf13/cobra@v1.10.2/command.go:1071
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3790039Z github.com/spf13/cobra.(*Command).ExecuteContext(...)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3790362Z 	github.com/spf13/cobra@v1.10.2/command.go:1064
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3790892Z github.com/cosmos/cosmos-sdk/server/cmd.Execute(0xc0023a2c08, {0x0, 0x0}, {0xc00146a780, 0x51})
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3791427Z 	github.com/cosmos/cosmos-sdk@v0.53.7/server/cmd/execute.go:34 +0x187
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3791800Z main.main()
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3792035Z 	github.com/fetchai/fetchd/cmd/fetchd/main.go:13 +0x2a
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:31:37.3805982Z ##[error]Process completed with exit code 2.

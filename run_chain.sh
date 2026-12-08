@@ -32,6 +32,36 @@ log "binary: $(file "$FETCHD" | cut -c1-160)"
 export HOME="$PWD"
 rm -rf "$HOME_DIR"
 "$FETCHD" init testnode --chain-id "$CHAIN_ID" --home "$HOME_DIR" >/dev/null 2>&1
+# run-1 fix: bond_denom default genesis is "stake" but all funds/gentx are in
+# afet — InitGenesis failed "got afet, expected stake". Set every denom to
+# afet BEFORE collect-gentxs (run 1 root cause, see runs/run1-2026-12-08/RUN1.md).
+python3 - "$HOME_DIR/config/genesis.json" <<'EOF'
+import json, sys
+p = sys.argv[1]
+g = json.load(open(p))
+try:
+    g["app_state"]["staking"]["params"]["bond_denom"] = "afet"
+except KeyError:
+    print("FATAL: staking.params.bond_denom not found in genesis", file=sys.stderr); sys.exit(1)
+try:
+    g["app_state"]["mint"]["params"]["mint_denom"] = "afet"
+except KeyError:
+    print("WARN: mint.params.mint_denom not found, skipping")
+try:
+    for c in g["app_state"]["gov"]["params"].get("min_deposit", []):
+        c["denom"] = "afet"
+    for c in g["app_state"]["gov"]["params"].get("expedited_min_deposit", []):
+        c["denom"] = "afet"
+except KeyError:
+    print("WARN: gov.params deposits not found, skipping")
+try:
+    g["app_state"]["crisis"]["constant_fee"]["denom"] = "afet"
+except KeyError:
+    print("WARN: crisis.constant_fee.denom not found, skipping")
+json.dump(g, open(p, "w"), indent=2)
+print("genesis denoms -> afet (staking/mint/gov/crisis)")
+EOF
+grep -q '"bond_denom": "afet"' "$HOME_DIR/config/genesis.json" && log "bond_denom=afet OK" || { log "FATAL: bond_denom edit failed"; exit 2; }
 "$FETCHD" keys add tester --keyring-backend test --home "$HOME_DIR" >/dev/null 2>&1
 TESTER=$("$FETCHD" keys show tester -a --keyring-backend test --home "$HOME_DIR")
 log "tester: $TESTER"

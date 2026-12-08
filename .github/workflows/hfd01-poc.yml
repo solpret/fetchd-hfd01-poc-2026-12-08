@@ -3,7 +3,7 @@ name: H-FD-01 PoC — fetchd Singlepass compile-time DoS (test chain only)
 # White-hat PoC for H-FD-01 (GHSA-w8cf-q8hp-4933). Runs ONLY a throwaway
 # single-node local chain + an isolated wasmer compile bench on the runner.
 # No mainnet, no live chain contact, no funds, no submission to any team.
-# Run 1 of max 3 (task budget).
+# Run 2 of max 3 (task budget).
 
 on:
   workflow_dispatch:
@@ -39,6 +39,8 @@ jobs:
             bench-results.jsonl
             bench/bench-7.5.0.jsonl
             bench/bench-7.6.0.jsonl
+            bench/bench75/cargo-stderr.txt
+            bench/bench76/cargo-stderr.txt
 
   chain-test:
     name: "Single-node fetchd chain (image v0.15.2-rc0)"

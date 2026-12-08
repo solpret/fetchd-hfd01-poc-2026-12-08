@@ -1,0 +1,369 @@
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	﻿2026-12-08T13:29:24.8588501Z Current runner version: '2.338.2'
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8615206Z ##[group]Runner Image Provisioner
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8616145Z Hosted Compute Agent
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8616828Z Version: 20261111.635
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8617463Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8618412Z Build Date: 2026-11-11T01:49:01Z
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8619193Z Worker ID: {e58ef4b3-269b-425d-a169-be70b2423b9f}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8619946Z Region: westcentralus
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8620571Z Cloud: Azure
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8621136Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8622679Z ##[group]Operating System
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8623428Z Ubuntu
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8623976Z 26.04.1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8624523Z LTS
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8625044Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8625582Z ##[group]Runner Image
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8626227Z Image: ubuntu-26.04
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8626816Z Version: 20261129.15.1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8628077Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8629875Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8630918Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8632147Z ##[group]GITHUB_TOKEN Permissions
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8634123Z Contents: read
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8634739Z Metadata: read
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8635399Z Packages: read
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8636001Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8638325Z Secret source: Actions
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8639343Z Cache mode: write
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.8640028Z Prepare workflow directory
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.9045330Z Prepare all required actions
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:24.9114875Z Getting action download info
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:25.2017388Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:25.3057665Z Download action repository 'dtolnay/rust-toolchain@stable' (SHA:39008827e6b4319a349e9a42dfc90579dd25f1ca)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:25.5260364Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:29:25.7632541Z Complete job name: Singlepass compile bench (7.5.0 vs 7.6.0)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	﻿2026-12-08T13:29:25.8587042Z ##[group]Run actions/checkout@v4
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8588175Z with:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8588699Z   repository: solpret/fetchd-hfd01-poc-2026-12-08
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8592844Z   token: ***
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8593278Z   ssh-strict: true
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8593707Z   ssh-user: git
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8594145Z   persist-credentials: true
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8594636Z   clean: true
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8595079Z   sparse-checkout-cone-mode: true
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8595605Z   fetch-depth: 1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8596036Z   fetch-tags: false
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8596475Z   show-progress: true
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8596916Z   lfs: false
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8597326Z   submodules: false
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8597888Z   set-safe-directory: true
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8598408Z   allow-unsafe-pr-checkout: false
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:25.8599192Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.1748298Z Syncing repository: solpret/fetchd-hfd01-poc-2026-12-08
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.1751226Z ##[group]Getting Git version info
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.1752781Z Working directory is '/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08'
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.1754994Z [command]/usr/bin/git version
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.1765506Z git version 2.56.1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.1799380Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.1824957Z Temporarily overriding HOME='/home/runner/work/_temp/07944347-e95e-425d-bdaa-92b39dca37b5' before making global git config changes
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.1828298Z Adding repository directory to the temporary git global config as a safe directory
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.1831539Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.1923886Z Deleting the contents of '/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08'
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.1927569Z ##[group]Initializing the repository
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.1933895Z [command]/usr/bin/git init /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2045133Z hint: Using 'master' as the name for the initial branch. This default branch name
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2046916Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2048579Z hint: to use in all of your new repositories, which will suppress this warning,
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2049780Z hint: call:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2050404Z hint:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2051196Z hint: 	git config --global init.defaultBranch <name>
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2052173Z hint:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2053076Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2054577Z hint: 'development'. The just-created branch can be renamed via this command:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2055765Z hint:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2056410Z hint: 	git branch -m <name>
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2057152Z hint:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2058352Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2061247Z Initialized empty Git repository in /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/.git/
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2074607Z [command]/usr/bin/git remote add origin https://github.com/solpret/fetchd-hfd01-poc-2026-12-08
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2141790Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2143379Z ##[group]Disabling automatic garbage collection
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2145987Z [command]/usr/bin/git config --local gc.auto 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2224883Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2226419Z ##[group]Setting up auth
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2234222Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2283086Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2888861Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.2928884Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.3214473Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.3256377Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.3549308Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.3594453Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.3595989Z ##[group]Fetching the repository
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.3606524Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1e3d557684876efbac6a624832e29f9c2de93fe5:refs/remotes/origin/main
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.7068799Z From https://github.com/solpret/fetchd-hfd01-poc-2026-12-08
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.7071349Z  * [new ref]         1e3d557684876efbac6a624832e29f9c2de93fe5 -> origin/main
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.7077316Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.7079975Z ##[group]Determining the checkout info
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.7082700Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.7084611Z [command]/usr/bin/git sparse-checkout disable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.7153064Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.7190436Z ##[group]Checking out the ref
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.7195843Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.7290414Z Switched to a new branch 'main'
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.7295714Z branch 'main' set up to track 'origin/main'.
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.7303376Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.7355756Z [command]/usr/bin/git log -1 --format=%H
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:29:26.7384185Z 1e3d557684876efbac6a624832e29f9c2de93fe5
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	﻿2026-12-08T13:29:26.8184746Z ##[group]Run dtolnay/rust-toolchain@stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8186045Z with:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8186886Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8188098Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8291325Z ##[start-action display=Parse toolchain version;id=__dtolnay_rust-toolchain.parse]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8378445Z ##[group]Run if [[ -z $toolchain ]]; then
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8379816Z ^[[36;1mif [[ -z $toolchain ]]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8381785Z ^[[36;1m  # GitHub does not enforce `required: true` inputs itself. https://github.com/actions/runner/issues/1070^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8383893Z ^[[36;1m  echo "'toolchain' is a required input" >&2^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8385101Z ^[[36;1m  exit 1^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8386403Z ^[[36;1melif [[ $toolchain =~ ^stable' '[0-9]+' '(year|month|week|day)s?' 'ago$ ]]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8388133Z ^[[36;1m  if [[ Linux == macOS ]]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8390169Z ^[[36;1m    echo "toolchain=1.$((($(date -v-$(sed 's/stable \([0-9]*\) \(.\).*/\1\2/' <<< $toolchain) +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8392261Z ^[[36;1m  else^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8393871Z ^[[36;1m    echo "toolchain=1.$((($(date --date "${toolchain#stable }" +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8395715Z ^[[36;1m  fi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8396939Z ^[[36;1melif [[ $toolchain =~ ^stable' 'minus' '[0-9]+' 'releases?$ ]]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8399115Z ^[[36;1m  echo "toolchain=1.$((($(date +%s)/60/60/24-16569)/7/6-${toolchain//[^0-9]/}))" >> $GITHUB_OUTPUT^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8400933Z ^[[36;1melif [[ $toolchain =~ ^1\.[0-9]+$ ]]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8402976Z ^[[36;1m  echo "toolchain=1.$((i=${toolchain#1.}, c=($(date +%s)/60/60/24-16569)/7/6, i+9*i*(10*i<=c)+90*i*(100*i<=c)))" >> $GITHUB_OUTPUT^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8404920Z ^[[36;1melse^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8405749Z ^[[36;1m  delimiter=EOF^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8406977Z ^[[36;1m  while [[ $toolchain == *$delimiter* ]]; do delimiter+=_; done^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8409056Z ^[[36;1m  printf 'toolchain<<%s\n%s\n%s\n' "$delimiter" "$toolchain" "$delimiter" >> $GITHUB_OUTPUT^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8410731Z ^[[36;1mfi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8451466Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8452887Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8453663Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8454507Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8588705Z ##[end-action id=__dtolnay_rust-toolchain.parse;outcome=success;conclusion=success;duration_ms=29]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8598419Z ##[start-action display=Set $CARGO_HOME;id=__dtolnay_rust-toolchain.__run]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8654529Z ##[group]Run echo CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8656316Z ^[[36;1mecho CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8691125Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8692431Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8775024Z ##[end-action id=__dtolnay_rust-toolchain.__run;outcome=success;conclusion=success;duration_ms=17]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8781966Z ##[start-action display=Install rustup if needed;id=__dtolnay_rust-toolchain.__run_2]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8833992Z ##[group]Run if ! command -v rustup &>/dev/null; then
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8835381Z ^[[36;1mif ! command -v rustup &>/dev/null; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8838355Z ^[[36;1m  curl --proto '=https' --tlsv1.2 --retry 10 --retry-connrefused --location --silent --show-error --fail https://sh.rustup.rs | sh -s -- --default-toolchain none -y^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8841074Z ^[[36;1m  echo "$CARGO_HOME/bin" >> $GITHUB_PATH^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8842194Z ^[[36;1mfi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8876832Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8878371Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8879164Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8880144Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8961782Z ##[end-action id=__dtolnay_rust-toolchain.__run_2;outcome=success;conclusion=success;duration_ms=17]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8969201Z ##[start-action display=Install rustup if needed on windows;id=__dtolnay_rust-toolchain.__run_3]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.8985159Z ##[end-action id=__dtolnay_rust-toolchain.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9005849Z ##[start-action display=rustup toolchain install stable;id=__dtolnay_rust-toolchain.__run_4]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9047408Z ##[group]Run set -f  # split targets and components on commas and whitespace, without glob expansion
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9050097Z ^[[36;1mset -f  # split targets and components on commas and whitespace, without glob expansion^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9051790Z ^[[36;1mflags=()^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9052850Z ^[[36;1mfor t in ${targets//,/ }; do flags+=(--target "$t"); done^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9054435Z ^[[36;1mfor c in ${components//,/ }; do flags+=(--component "$c"); done^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9056314Z ^[[36;1mif [[ $toolchain == nightly && -n $components ]]; then flags+=(--allow-downgrade); fi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9058160Z ^[[36;1mlog=$(mktemp)^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9059119Z ^[[36;1mtrap 'rm -f "$log"' EXIT^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9060168Z ^[[36;1mfor attempt in 1 2 3 4 5; do^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9062339Z ^[[36;1m  if rustup toolchain install "$toolchain" "${flags[@]}" --profile minimal --no-self-update --force-non-host 2>&1 | tee "$log"; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9064484Z ^[[36;1m    break^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9065303Z ^[[36;1m  else^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9066109Z ^[[36;1m    status=$?^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9066982Z ^[[36;1m  fi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9068293Z ^[[36;1m  if [[ $attempt == 5 ]] || ! grep -Fq 'checksum failed for ' "$log" \^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9070377Z ^[[36;1m      || ! grep -Fq 'this is likely due to an ongoing update of the official release server' "$log"; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9072141Z ^[[36;1m    exit "$status"^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9073262Z ^[[36;1m  fi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9074609Z ^[[36;1m  echo "Retrying rustup toolchain install in 30 seconds (retry $attempt of 4)" >&2^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9076249Z ^[[36;1m  sleep 30^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9077074Z ^[[36;1mdone^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9112843Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9114147Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9114925Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9115952Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9116756Z   targets: 
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9117501Z   components: 
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9118573Z   RUSTUP_PERMIT_COPY_RENAME: 1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:26.9119516Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.2066482Z info: syncing channel updates for stable-x86_64-unknown-linux-gnu
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.3781192Z 
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.3863501Z   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.1 (20ddd0171 2026-11-25)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.3864414Z 
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.3915002Z ##[end-action id=__dtolnay_rust-toolchain.__run_4;outcome=success;conclusion=success;duration_ms=490]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.3924071Z ##[start-action display=rustup default stable;id=__dtolnay_rust-toolchain.__run_5]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.3952444Z ##[group]Run rustup default "$toolchain" --force-non-host
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.3953172Z ^[[36;1mrustup default "$toolchain" --force-non-host^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.3987535Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.3988365Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.3988786Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.3989266Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.3989687Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4090562Z info: using existing install for stable-x86_64-unknown-linux-gnu
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4104371Z info: default toolchain set to stable-x86_64-unknown-linux-gnu
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4104857Z 
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4185374Z   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.1 (20ddd0171 2026-11-25)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4186291Z 
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4205543Z ##[end-action id=__dtolnay_rust-toolchain.__run_5;outcome=success;conclusion=success;duration_ms=28]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4211525Z ##[start-action display=Create cachekey;id=__dtolnay_rust-toolchain.rustc-version]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4237652Z ##[group]Run DATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4239120Z ^[[36;1mDATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4240086Z ^[[36;1mHASH=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-hash: //p')^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4240858Z ^[[36;1mecho "cachekey=$(echo $DATE$HASH | head -c12)" >> $GITHUB_OUTPUT^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4275422Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4275994Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4276392Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4276835Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.4277216Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5220281Z ##[end-action id=__dtolnay_rust-toolchain.rustc-version;outcome=success;conclusion=success;duration_ms=100]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5224363Z ##[start-action display=Disable incremental compilation;id=__dtolnay_rust-toolchain.__run_6]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5250537Z ##[group]Run if [ -z "${CARGO_INCREMENTAL+set}" ]; then
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5251146Z ^[[36;1mif [ -z "${CARGO_INCREMENTAL+set}" ]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5251701Z ^[[36;1m  echo CARGO_INCREMENTAL=0 >> $GITHUB_ENV^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5252204Z ^[[36;1mfi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5286150Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5286746Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5287149Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5287587Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5354735Z ##[end-action id=__dtolnay_rust-toolchain.__run_6;outcome=success;conclusion=success;duration_ms=12]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5358321Z ##[start-action display=Enable colors in Cargo output;id=__dtolnay_rust-toolchain.__run_7]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5383075Z ##[group]Run if [ -z "${CARGO_TERM_COLOR+set}" ]; then
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5383696Z ^[[36;1mif [ -z "${CARGO_TERM_COLOR+set}" ]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5384312Z ^[[36;1m  echo CARGO_TERM_COLOR=always >> $GITHUB_ENV^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5384845Z ^[[36;1mfi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5417506Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5418485Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5418920Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5419400Z   CARGO_INCREMENTAL: 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5419819Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5509171Z ##[end-action id=__dtolnay_rust-toolchain.__run_7;outcome=success;conclusion=success;duration_ms=12]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5515169Z ##[start-action display=Enable Cargo sparse registry;id=__dtolnay_rust-toolchain.__run_8]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5543321Z ##[group]Run # implemented in 1.66, stabilized in 1.68, made default in 1.70
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5544115Z ^[[36;1m# implemented in 1.66, stabilized in 1.68, made default in 1.70^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5545106Z ^[[36;1mif [ -z "${CARGO_REGISTRIES_CRATES_IO_PROTOCOL+set}" -o -f "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol ]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5546174Z ^[[36;1m  if rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[89]\.'; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5547034Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5548034Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=sparse >> $GITHUB_ENV^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5548811Z ^[[36;1m  elif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[67]\.'; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5549663Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5550439Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git >> $GITHUB_ENV^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5551005Z ^[[36;1m  fi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5551393Z ^[[36;1mfi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5585976Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5586549Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5587136Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5587917Z   CARGO_INCREMENTAL: 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5588373Z   CARGO_TERM_COLOR: always
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5588814Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5589215Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5917374Z ##[end-action id=__dtolnay_rust-toolchain.__run_8;outcome=success;conclusion=success;duration_ms=40]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5923640Z ##[start-action display=Work around spurious network errors in curl 8.0;id=__dtolnay_rust-toolchain.__run_9]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5950631Z ##[group]Run # https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5951726Z ^[[36;1m# https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5952639Z ^[[36;1mif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.7[01]\.'; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5953382Z ^[[36;1m  echo CARGO_HTTP_MULTIPLEXING=false >> $GITHUB_ENV^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5953920Z ^[[36;1mfi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5992110Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5992719Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5993130Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5993614Z   CARGO_INCREMENTAL: 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5994048Z   CARGO_TERM_COLOR: always
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5994494Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.5994905Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6196703Z ##[end-action id=__dtolnay_rust-toolchain.__run_9;outcome=success;conclusion=success;duration_ms=27]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6203582Z ##[start-action display=rustc +stable --version --verbose;id=__dtolnay_rust-toolchain.__run_10]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6229027Z ##[group]Run rustc +"$toolchain" --version --verbose
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6229616Z ^[[36;1mrustc +"$toolchain" --version --verbose^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6264398Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6264942Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6265327Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6265790Z   CARGO_INCREMENTAL: 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6266213Z   CARGO_TERM_COLOR: always
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6266643Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6267034Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6455042Z rustc 1.100.1 (20ddd0171 2026-11-25)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6456030Z binary: rustc
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6456832Z commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6457967Z commit-date: 2026-11-25
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6458755Z host: x86_64-unknown-linux-gnu
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6459216Z release: 1.100.1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6460198Z LLVM version: 23.1.5
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:29:27.6485761Z ##[end-action id=__dtolnay_rust-toolchain.__run_10;outcome=success;conclusion=success;duration_ms=28]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	﻿2026-12-08T13:29:27.6553099Z ##[group]Run python3 gen_wasm.py
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.6553655Z ^[[36;1mpython3 gen_wasm.py^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.6554377Z ^[[36;1mgit diff --exit-code -- modules/ || (echo "ERROR: regenerated modules differ from committed ones"; exit 1)^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.6590526Z shell: /usr/bin/bash -e {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.6590996Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.6591394Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.6591848Z   CARGO_INCREMENTAL: 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.6592264Z   CARGO_TERM_COLOR: always
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.6592686Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.7149099Z baseline.wasm: 107 bytes sha256=5403d1cd5cedca3d... D=0 N=0 ends=0 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.7150463Z A-S.wasm: 1645 bytes sha256=e423baf123170af0... D=256 N=256 ends=256 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.7151712Z B-S.wasm: 1645 bytes sha256=89ff50a3aec90e3e... D=256 N=256 ends=256 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.7152605Z C-S.wasm: 2413 bytes sha256=b606d524c5d73d82... D=256 N=256 ends=256 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.7153432Z A-M.wasm: 15469 bytes sha256=bcd41da6a6af6e64... D=1024 N=4096 ends=4096 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.7154324Z B-M.wasm: 15469 bytes sha256=5acd743d7ccfd606... D=1024 N=4096 ends=4096 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.7155113Z C-M.wasm: 27759 bytes sha256=adc21679578b77b2... D=1024 N=4096 ends=4096 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.7155916Z A-L.wasm: 55407 bytes sha256=69cd382220dbaa33... D=2048 N=16384 ends=16384 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.7156984Z B-L.wasm: 55407 bytes sha256=8780faa78bd2bc0b... D=2048 N=16384 ends=16384 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.7158061Z C-L.wasm: 104559 bytes sha256=c0fb7f80c13d947b... D=2048 N=16384 ends=16384 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:29:27.7158740Z wrote 10 modules + manifest.json
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	﻿2026-12-08T13:29:27.7273558Z ##[group]Run bash run_bench.sh
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:29:27.7274096Z ^[[36;1mbash run_bench.sh^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:29:27.7308946Z shell: /usr/bin/bash -e {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:29:27.7309387Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:29:27.7309775Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:29:27.7310232Z   CARGO_INCREMENTAL: 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:29:27.7310649Z   CARGO_TERM_COLOR: always
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:29:27.7311065Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:29:27.7411559Z === wasmer-compiler-singlepass 7.75.0 ===
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:33:44.4190564Z === wasmer-compiler-singlepass 7.76.0 ===
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:38:04.3460826Z === SUMMARY ===
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	﻿2026-12-08T13:38:04.3565691Z ##[group]Run actions/upload-artifact@v4
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.3566040Z with:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.3566245Z   name: wasmer-bench-results
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.3566611Z   path: bench-results.jsonl
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	bench/bench-7.5.0.jsonl
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	bench/bench-7.6.0.jsonl
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.3567019Z   if-no-files-found: warn
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.3567257Z   compression-level: 6
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.3567467Z   overwrite: false
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.3567876Z   include-hidden-files: false
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.3568149Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.3568357Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.3568601Z   CARGO_INCREMENTAL: 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.3568824Z   CARGO_TERM_COLOR: always
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.3569042Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.5314784Z (node:11246) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.5315855Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.5393626Z Multiple search paths detected. Calculating the least common ancestor of all paths
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.5471936Z The least common ancestor is /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08. This will be the root directory of the artifact
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.5473505Z With the provided path, there will be 3 files uploaded
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.5474778Z Artifact name is valid!
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.5475395Z Root directory input is valid!
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.8748396Z Beginning upload of artifact content to blob storage
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:04.9000659Z (node:11246) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:05.0896317Z Uploaded bytes 434
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:05.1567922Z Finished uploading artifact content to blob storage!
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:05.1569166Z SHA256 digest of uploaded artifact zip is 40ffa0184de61ad280e6cd9981831a915ab726138e5bfa13fbd0144b036a6d09
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:05.1572339Z Finalizing artifact upload
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:05.5293373Z Artifact wasmer-bench-results.zip successfully finalized. Artifact ID 16172723442
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:05.5294732Z Artifact wasmer-bench-results has been successfully uploaded! Final size is 434 bytes. Artifact ID is 16172723442
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:38:05.5302396Z Artifact download URL: https://github.com/solpret/fetchd-hfd01-poc-2026-12-08/actions/runs/48070670621/artifacts/16172723442
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	﻿2026-12-08T13:38:05.5528716Z Post job cleanup.
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:38:05.6464722Z [command]/usr/bin/git version
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:38:05.6510496Z git version 2.56.1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:38:05.6555335Z Temporarily overriding HOME='/home/runner/work/_temp/16e20ea2-5e71-4c8a-94ec-a877ad6693cc' before making global git config changes
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:38:05.6556685Z Adding repository directory to the temporary git global config as a safe directory
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:38:05.6561642Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:38:05.6605768Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:38:05.6649479Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:38:05.6978743Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:38:05.7012281Z http.https://github.com/.extraheader
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:38:05.7027965Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:38:05.7064582Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:38:05.7398461Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:38:05.7476480Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Singlepass compile bench (7.5.0 vs 7.6.0)	Complete job	﻿2026-12-08T13:38:05.7940436Z Cleaning up orphan processes
+Singlepass compile bench (7.5.0 vs 7.6.0)	Complete job	2026-12-08T13:38:05.8312281Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
