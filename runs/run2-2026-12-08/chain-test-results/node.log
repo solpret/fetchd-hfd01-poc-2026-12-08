@@ -1,0 +1,207 @@
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003415200, ibc}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc0034150a0, authz}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003415270, icacontroller}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003415250, icahost}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc0034151d0, epochs}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc0034151e0, protocolpool}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003414f90, distribution}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc0034152b0, params}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003414ec0, acc}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc0034152a0, tokenfactory}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003415050, feegrant}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003414f80, mint}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc0034151c0, group}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003414f40, bank}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc0034152e0, liquid}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003415070, circuit}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc0034152d0, capability}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003414f70, staking}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003414fd0, slashing}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003415020, consensus}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003415060, evidence}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003415210, transfer}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003415220, wasm}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003414ff0, gov}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003415190, nft}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mUpgrading IAVL storage for faster queries + execution on live state. This may take a while[0m [36mcommit=[0m436F6D6D697449447B5B5D3A307D [36mmodule=[0mserver [36mstore_key=[0m"KVStoreKey{0xc003415030, upgrade}" [36mversion=[0m1
+[90m1:50PM[0m [32mINF[0m [1mstarting node with ABCI CometBFT in-process[0m [36mmodule=[0mserver
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mmultiAppConn [36mmodule=[0mproxy [36mmsg=[0m"Starting multiAppConn service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mconnection=[0mquery [36mimpl=[0mlocalClient [36mmodule=[0mabci-client [36mmsg=[0m"Starting localClient service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mconnection=[0msnapshot [36mimpl=[0mlocalClient [36mmodule=[0mabci-client [36mmsg=[0m"Starting localClient service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mconnection=[0mmempool [36mimpl=[0mlocalClient [36mmodule=[0mabci-client [36mmsg=[0m"Starting localClient service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mconnection=[0mconsensus [36mimpl=[0mlocalClient [36mmodule=[0mabci-client [36mmsg=[0m"Starting localClient service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mEventBus [36mmodule=[0mevents [36mmsg=[0m"Starting EventBus service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mPubSub [36mmodule=[0mpubsub [36mmsg=[0m"Starting PubSub service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mIndexerService [36mmodule=[0mtxindex [36mmsg=[0m"Starting IndexerService service"
+[90m1:50PM[0m [32mINF[0m [1mABCI Handshake App Info[0m [36mhash=[0mE3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855 [36mheight=[0m0 [36mmodule=[0mconsensus [36mprotocol-version=[0m0 [36msoftware-version=[0mv0.15.2-rc0-0-g8c9efb4
+[90m1:50PM[0m [32mINF[0m [1mABCI Replay Blocks[0m [36mappHeight=[0m0 [36mmodule=[0mconsensus [36mstateHeight=[0m0 [36mstoreHeight=[0m0
+[90m1:50PM[0m [32mINF[0m [1mInitChain[0m [36mchainID=[0mfetchd-poc-1 [36minitialHeight=[0m1 [36mmodule=[0mbaseapp
+[90m1:50PM[0m [32mINF[0m [1minitializing blockchain state from genesis.json[0m [36mmodule=[0mbaseapp
+[90m1:50PM[0m [32mINF[0m [1mCompleted ABCI Handshake - CometBFT and App are synced[0m [36mappHash=[0mE3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855 [36mappHeight=[0m0 [36mmodule=[0mconsensus
+[90m1:50PM[0m [32mINF[0m [1mVersion info[0m [36mabci=[0m2.0.0 [36mblock=[0m11 [36mcommit_hash=[0m [36mmodule=[0mserver [36mp2p=[0m8 [36mtendermint_version=[0m0.38.26
+[90m1:50PM[0m [32mINF[0m [1mThis node is a validator[0m [36maddr=[0m79FCDD17BF91E155361B646F4509AFDD04998CC7 [36mmodule=[0mconsensus [36mpubKey=[0mPubKeyEd25519{C3432F54DDAB4A024FD1D1DCD9699604496D5DE5D4DA60003F8482E5F3EC01BB}
+[90m1:50PM[0m [32mINF[0m [1mP2P Node ID[0m [36mID=[0m9521b90f66208541e3389dd73d39af9e9d27d073 [36mfile=[0m/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/config/node_key.json [36mmodule=[0mp2p
+[90m1:50PM[0m [32mINF[0m [1mAdding persistent peers[0m [36maddrs=[0m[] [36mmodule=[0mp2p
+[90m1:50PM[0m [32mINF[0m [1mAdding unconditional peer ids[0m [36mids=[0m[] [36mmodule=[0mp2p
+[90m1:50PM[0m [32mINF[0m [1mAdd our address to book[0m [36maddr=[0m9521b90f66208541e3389dd73d39af9e9d27d073@0.0.0.0:26656 [36mbook=[0m/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/config/addrbook.json [36mmodule=[0mp2p
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mNode [36mmodule=[0mserver [36mmsg=[0m"Starting Node service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0m"P2P Switch" [36mmodule=[0mp2p [36mmsg=[0m"Starting P2P Switch service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mStateSync [36mmodule=[0mstatesync [36mmsg=[0m"Starting StateSync service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mPEX [36mmodule=[0mpex [36mmsg=[0m"Starting PEX service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mbook=[0m/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/config/addrbook.json [36mimpl=[0mAddrBook [36mmodule=[0mp2p [36mmsg=[0m"Starting AddrBook service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mMempool [36mmodule=[0mmempool [36mmsg=[0m"Starting Mempool service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mReactor [36mmodule=[0mblocksync [36mmsg=[0m"Starting Reactor service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mConsensusReactor [36mmodule=[0mconsensus [36mmsg=[0m"Starting Consensus service"
+[90m1:50PM[0m [32mINF[0m [1mReactor [0m [36mmodule=[0mconsensus [36mwaitSync=[0mfalse
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mConsensusState [36mmodule=[0mconsensus [36mmsg=[0m"Starting State service"
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mbaseWAL [36mmodule=[0mconsensus [36mmsg=[0m"Starting baseWAL service" [36mwal=[0m/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/data/cs.wal/wal
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mGroup [36mmodule=[0mconsensus [36mmsg=[0m"Starting Group service" [36mwal=[0m/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/data/cs.wal/wal
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mTimeoutTicker [36mmodule=[0mconsensus [36mmsg=[0m"Starting TimeoutTicker service"
+[90m1:50PM[0m [32mINF[0m [1mSearching for height[0m [36mheight=[0m1 [36mmax=[0m0 [36mmin=[0m0 [36mmodule=[0mconsensus [36mwal=[0m/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/data/cs.wal/wal
+[90m1:50PM[0m [32mINF[0m [1mSearching for height[0m [36mheight=[0m0 [36mmax=[0m0 [36mmin=[0m0 [36mmodule=[0mconsensus [36mwal=[0m/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/data/cs.wal/wal
+[90m1:50PM[0m [32mINF[0m [1mFound[0m [36mheight=[0m0 [36mindex=[0m0 [36mmodule=[0mconsensus [36mwal=[0m/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/data/cs.wal/wal
+[90m1:50PM[0m [32mINF[0m [1mCatchup by replaying consensus messages[0m [36mheight=[0m1 [36mmodule=[0mconsensus
+[90m1:50PM[0m [32mINF[0m [1mReplay: Done[0m [36mmodule=[0mconsensus
+[90m1:50PM[0m [32mINF[0m [1mservice start[0m [36mimpl=[0mEvidence [36mmodule=[0mevidence [36mmsg=[0m"Starting Evidence service"
+[90m1:50PM[0m [32mINF[0m [1mSaving AddrBook to file[0m [36mbook=[0m/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/config/addrbook.json [36mmodule=[0mp2p [36msize=[0m0
+[90m1:50PM[0m [32mINF[0m [1mstarting API server...[0m [36maddress=[0mtcp://127.0.0.1:1317 [36mmodule=[0mapi-server
+[90m1:50PM[0m [32mINF[0m [1mserve[0m [36mmodule=[0mapi-server [36mmsg=[0m"Starting RPC HTTP server on 127.0.0.1:1317"
+[90m1:50PM[0m [32mINF[0m [1mserve[0m [36mmodule=[0mrpc-server [36mmsg=[0m"Starting RPC HTTP server on 127.0.0.1:26657"
+[90m1:50PM[0m [32mINF[0m [1mEnsure peers[0m [36mmodule=[0mpex [36mnumDialing=[0m0 [36mnumInPeers=[0m0 [36mnumOutPeers=[0m0 [36mnumToDial=[0m10
+[90m1:50PM[0m [32mINF[0m [1mNo addresses to dial. Falling back to seeds[0m [36mmodule=[0mpex
+[90m1:50PM[0m [32mINF[0m [1mstarting gRPC server...[0m [36maddress=[0mlocalhost:9090 [36mmodule=[0mgrpc-server
+[90m1:50PM[0m [32mINF[0m [1mTimed out[0m [36mdur=[0m4993.369104 [36mheight=[0m1 [36mmodule=[0mconsensus [36mround=[0m0 [36mstep=[0mRoundStepNewHeight
+[90m1:50PM[0m [32mINF[0m [1mreceived proposal[0m [36mmodule=[0mconsensus [36mproposal=[0m"Proposal{1/0 (A10301A420B2E316319382BADF3E78F4075600A8F3C7320B18A4076B4E12B64C:1:A1229B63629C, -1) C1876AD028A7 @ 2026-12-08T13:50:11.429700932Z}" [36mproposer=[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+[90m1:50PM[0m [32mINF[0m [1mreceived complete proposal block[0m [36mhash=[0mA10301A420B2E316319382BADF3E78F4075600A8F3C7320B18A4076B4E12B64C [36mheight=[0m1 [36mmodule=[0mconsensus
+[90m1:50PM[0m [32mINF[0m [1mfinalizing commit of block[0m [36mhash=[0mA10301A420B2E316319382BADF3E78F4075600A8F3C7320B18A4076B4E12B64C [36mheight=[0m1 [36mmodule=[0mconsensus [36mnum_txs=[0m0 [36mroot=[0mE3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+[90m1:50PM[0m [32mINF[0m [1mfinalized block[0m [36mblock_app_hash=[0m399CA0A820D87764495A6E8481879222D7916D8767118047F4AF22E0A6397792 [36mheight=[0m1 [36mmodule=[0mstate [36mnum_txs_res=[0m0 [36mnum_val_updates=[0m0
+[90m1:50PM[0m [32mINF[0m [1mexecuted block[0m [36mapp_hash=[0m399CA0A820D87764495A6E8481879222D7916D8767118047F4AF22E0A6397792 [36mheight=[0m1 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mcommitted state[0m [36mblock_app_hash=[0mE3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855 [36mheight=[0m1 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mindexed block events[0m [36mheight=[0m1 [36mmodule=[0mtxindex
+[90m1:50PM[0m [32mINF[0m [1mTimed out[0m [36mdur=[0m4994.222609 [36mheight=[0m2 [36mmodule=[0mconsensus [36mround=[0m0 [36mstep=[0mRoundStepNewHeight
+[90m1:50PM[0m [32mINF[0m [1mreceived proposal[0m [36mmodule=[0mconsensus [36mproposal=[0m"Proposal{2/0 (AD93EF56D5FBEC6D7E65745F25653BCC06ABB6D7AFB4BED4FE44D632E76EE2BE:1:EC78440C6538, -1) 11AEE2007459 @ 2026-12-08T13:50:16.437316256Z}" [36mproposer=[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+[90m1:50PM[0m [32mINF[0m [1mreceived complete proposal block[0m [36mhash=[0mAD93EF56D5FBEC6D7E65745F25653BCC06ABB6D7AFB4BED4FE44D632E76EE2BE [36mheight=[0m2 [36mmodule=[0mconsensus
+[90m1:50PM[0m [32mINF[0m [1mfinalizing commit of block[0m [36mhash=[0mAD93EF56D5FBEC6D7E65745F25653BCC06ABB6D7AFB4BED4FE44D632E76EE2BE [36mheight=[0m2 [36mmodule=[0mconsensus [36mnum_txs=[0m0 [36mroot=[0m399CA0A820D87764495A6E8481879222D7916D8767118047F4AF22E0A6397792
+[90m1:50PM[0m [32mINF[0m [1mfinalized block[0m [36mblock_app_hash=[0m34D74BE62C4338F4FB312F3F5EFB3795871048D50B96AE16A10C3F5DBEBB50BD [36mheight=[0m2 [36mmodule=[0mstate [36mnum_txs_res=[0m0 [36mnum_val_updates=[0m0
+[90m1:50PM[0m [32mINF[0m [1mexecuted block[0m [36mapp_hash=[0m34D74BE62C4338F4FB312F3F5EFB3795871048D50B96AE16A10C3F5DBEBB50BD [36mheight=[0m2 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mcommitted state[0m [36mblock_app_hash=[0m399CA0A820D87764495A6E8481879222D7916D8767118047F4AF22E0A6397792 [36mheight=[0m2 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mindexed block events[0m [36mheight=[0m2 [36mmodule=[0mtxindex
+[90m1:50PM[0m [32mINF[0m [1mTimed out[0m [36mdur=[0m4995.310191 [36mheight=[0m3 [36mmodule=[0mconsensus [36mround=[0m0 [36mstep=[0mRoundStepNewHeight
+[90m1:50PM[0m [32mINF[0m [1mreceived proposal[0m [36mmodule=[0mconsensus [36mproposal=[0m"Proposal{3/0 (D3AC6D9F368AD81234FEB9EEAD279D6CFB7CB1BB511460E18D60D40A20C135B0:1:681BF37723CA, -1) 8F189EA82532 @ 2026-12-08T13:50:21.446054147Z}" [36mproposer=[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+[90m1:50PM[0m [32mINF[0m [1mreceived complete proposal block[0m [36mhash=[0mD3AC6D9F368AD81234FEB9EEAD279D6CFB7CB1BB511460E18D60D40A20C135B0 [36mheight=[0m3 [36mmodule=[0mconsensus
+[90m1:50PM[0m [32mINF[0m [1mfinalizing commit of block[0m [36mhash=[0mD3AC6D9F368AD81234FEB9EEAD279D6CFB7CB1BB511460E18D60D40A20C135B0 [36mheight=[0m3 [36mmodule=[0mconsensus [36mnum_txs=[0m1 [36mroot=[0m34D74BE62C4338F4FB312F3F5EFB3795871048D50B96AE16A10C3F5DBEBB50BD
+[90m1:50PM[0m [32mINF[0m [1mfinalized block[0m [36mblock_app_hash=[0m78D2439FB142D77FF9928461430D70AAFD5346F1AFCA8674DA85DB028AB4CD12 [36mheight=[0m3 [36mmodule=[0mstate [36mnum_txs_res=[0m1 [36mnum_val_updates=[0m0
+[90m1:50PM[0m [32mINF[0m [1mexecuted block[0m [36mapp_hash=[0m78D2439FB142D77FF9928461430D70AAFD5346F1AFCA8674DA85DB028AB4CD12 [36mheight=[0m3 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mcommitted state[0m [36mblock_app_hash=[0m34D74BE62C4338F4FB312F3F5EFB3795871048D50B96AE16A10C3F5DBEBB50BD [36mheight=[0m3 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mindexed block events[0m [36mheight=[0m3 [36mmodule=[0mtxindex
+[90m1:50PM[0m [32mINF[0m [1mTimed out[0m [36mdur=[0m4993.105923 [36mheight=[0m4 [36mmodule=[0mconsensus [36mround=[0m0 [36mstep=[0mRoundStepNewHeight
+[90m1:50PM[0m [32mINF[0m [1mreceived proposal[0m [36mmodule=[0mconsensus [36mproposal=[0m"Proposal{4/0 (7557A5C26D659FE50DEBE276D9217F5809D76BCF9067AB65C25FB8D3AA9CDC31:1:D2B673DC9332, -1) 340F8D988099 @ 2026-12-08T13:50:26.454021313Z}" [36mproposer=[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+[90m1:50PM[0m [32mINF[0m [1mreceived complete proposal block[0m [36mhash=[0m7557A5C26D659FE50DEBE276D9217F5809D76BCF9067AB65C25FB8D3AA9CDC31 [36mheight=[0m4 [36mmodule=[0mconsensus
+[90m1:50PM[0m [32mINF[0m [1mfinalizing commit of block[0m [36mhash=[0m7557A5C26D659FE50DEBE276D9217F5809D76BCF9067AB65C25FB8D3AA9CDC31 [36mheight=[0m4 [36mmodule=[0mconsensus [36mnum_txs=[0m1 [36mroot=[0m78D2439FB142D77FF9928461430D70AAFD5346F1AFCA8674DA85DB028AB4CD12
+[90m1:50PM[0m [32mINF[0m [1mfinalized block[0m [36mblock_app_hash=[0m3CC62893C2217D3EEE65CE3B04314BB81D1C1797ECBB3DEA3B37F0D9605B393E [36mheight=[0m4 [36mmodule=[0mstate [36mnum_txs_res=[0m1 [36mnum_val_updates=[0m0
+[90m1:50PM[0m [32mINF[0m [1mexecuted block[0m [36mapp_hash=[0m3CC62893C2217D3EEE65CE3B04314BB81D1C1797ECBB3DEA3B37F0D9605B393E [36mheight=[0m4 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mcommitted state[0m [36mblock_app_hash=[0m78D2439FB142D77FF9928461430D70AAFD5346F1AFCA8674DA85DB028AB4CD12 [36mheight=[0m4 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mindexed block events[0m [36mheight=[0m4 [36mmodule=[0mtxindex
+[90m1:50PM[0m [32mINF[0m [1mTimed out[0m [36mdur=[0m4994.297132 [36mheight=[0m5 [36mmodule=[0mconsensus [36mround=[0m0 [36mstep=[0mRoundStepNewHeight
+[90m1:50PM[0m [32mINF[0m [1mreceived proposal[0m [36mmodule=[0mconsensus [36mproposal=[0m"Proposal{5/0 (FF9AA0998CE1119BC3726E3C9DFFA7A61F260D322D6BFFA0278151870B097849:1:48EF2FCB4BD4, -1) 4DB772D0E7C4 @ 2026-12-08T13:50:31.463334143Z}" [36mproposer=[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+[90m1:50PM[0m [32mINF[0m [1mreceived complete proposal block[0m [36mhash=[0mFF9AA0998CE1119BC3726E3C9DFFA7A61F260D322D6BFFA0278151870B097849 [36mheight=[0m5 [36mmodule=[0mconsensus
+[90m1:50PM[0m [32mINF[0m [1mfinalizing commit of block[0m [36mhash=[0mFF9AA0998CE1119BC3726E3C9DFFA7A61F260D322D6BFFA0278151870B097849 [36mheight=[0m5 [36mmodule=[0mconsensus [36mnum_txs=[0m1 [36mroot=[0m3CC62893C2217D3EEE65CE3B04314BB81D1C1797ECBB3DEA3B37F0D9605B393E
+[90m1:50PM[0m [32mINF[0m [1mfinalized block[0m [36mblock_app_hash=[0m4B386B9217074631EB64C61FC6DDA9A9B6CC3C9D0491F535D947CF539AB9077F [36mheight=[0m5 [36mmodule=[0mstate [36mnum_txs_res=[0m1 [36mnum_val_updates=[0m0
+[90m1:50PM[0m [32mINF[0m [1mexecuted block[0m [36mapp_hash=[0m4B386B9217074631EB64C61FC6DDA9A9B6CC3C9D0491F535D947CF539AB9077F [36mheight=[0m5 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mcommitted state[0m [36mblock_app_hash=[0m3CC62893C2217D3EEE65CE3B04314BB81D1C1797ECBB3DEA3B37F0D9605B393E [36mheight=[0m5 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mindexed block events[0m [36mheight=[0m5 [36mmodule=[0mtxindex
+[90m1:50PM[0m [32mINF[0m [1mEnsure peers[0m [36mmodule=[0mpex [36mnumDialing=[0m0 [36mnumInPeers=[0m0 [36mnumOutPeers=[0m0 [36mnumToDial=[0m10
+[90m1:50PM[0m [32mINF[0m [1mNo addresses to dial. Falling back to seeds[0m [36mmodule=[0mpex
+[90m1:50PM[0m [32mINF[0m [1mTimed out[0m [36mdur=[0m4994.531374 [36mheight=[0m6 [36mmodule=[0mconsensus [36mround=[0m0 [36mstep=[0mRoundStepNewHeight
+[90m1:50PM[0m [32mINF[0m [1mreceived proposal[0m [36mmodule=[0mconsensus [36mproposal=[0m"Proposal{6/0 (B3E3C268487ABABB9372ACEDBBD4FE230777A5182CFD1C26BF63FCCEFE262351:1:63CEA6F75F69, -1) 993FA7B68BD5 @ 2026-12-08T13:50:36.471273071Z}" [36mproposer=[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+[90m1:50PM[0m [32mINF[0m [1mreceived complete proposal block[0m [36mhash=[0mB3E3C268487ABABB9372ACEDBBD4FE230777A5182CFD1C26BF63FCCEFE262351 [36mheight=[0m6 [36mmodule=[0mconsensus
+[90m1:50PM[0m [32mINF[0m [1mfinalizing commit of block[0m [36mhash=[0mB3E3C268487ABABB9372ACEDBBD4FE230777A5182CFD1C26BF63FCCEFE262351 [36mheight=[0m6 [36mmodule=[0mconsensus [36mnum_txs=[0m1 [36mroot=[0m4B386B9217074631EB64C61FC6DDA9A9B6CC3C9D0491F535D947CF539AB9077F
+[90m1:50PM[0m [32mINF[0m [1mfinalized block[0m [36mblock_app_hash=[0mA902AFE9FCC24B62A32EC760E68BA6FFD123C80F0D9B18E5AB24C275D8BC8237 [36mheight=[0m6 [36mmodule=[0mstate [36mnum_txs_res=[0m1 [36mnum_val_updates=[0m0
+[90m1:50PM[0m [32mINF[0m [1mexecuted block[0m [36mapp_hash=[0mA902AFE9FCC24B62A32EC760E68BA6FFD123C80F0D9B18E5AB24C275D8BC8237 [36mheight=[0m6 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mcommitted state[0m [36mblock_app_hash=[0m4B386B9217074631EB64C61FC6DDA9A9B6CC3C9D0491F535D947CF539AB9077F [36mheight=[0m6 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mindexed block events[0m [36mheight=[0m6 [36mmodule=[0mtxindex
+[90m1:50PM[0m [32mINF[0m [1mTimed out[0m [36mdur=[0m4994.705205 [36mheight=[0m7 [36mmodule=[0mconsensus [36mround=[0m0 [36mstep=[0mRoundStepNewHeight
+[90m1:50PM[0m [32mINF[0m [1mreceived proposal[0m [36mmodule=[0mconsensus [36mproposal=[0m"Proposal{7/0 (7DDDB0DB554EEBBFB0223C9DE08C2AA4718CFC752D1D3EB20916360485E0C81C:1:7DDEC1D31F1F, -1) A26626E0CDB3 @ 2026-12-08T13:50:41.479587829Z}" [36mproposer=[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+[90m1:50PM[0m [32mINF[0m [1mreceived complete proposal block[0m [36mhash=[0m7DDDB0DB554EEBBFB0223C9DE08C2AA4718CFC752D1D3EB20916360485E0C81C [36mheight=[0m7 [36mmodule=[0mconsensus
+[90m1:50PM[0m [32mINF[0m [1mfinalizing commit of block[0m [36mhash=[0m7DDDB0DB554EEBBFB0223C9DE08C2AA4718CFC752D1D3EB20916360485E0C81C [36mheight=[0m7 [36mmodule=[0mconsensus [36mnum_txs=[0m1 [36mroot=[0mA902AFE9FCC24B62A32EC760E68BA6FFD123C80F0D9B18E5AB24C275D8BC8237
+[90m1:50PM[0m [32mINF[0m [1mfinalized block[0m [36mblock_app_hash=[0m67550F84F24DBEA4784599D8E164034D57184F088696A138BB5184B545CB4B69 [36mheight=[0m7 [36mmodule=[0mstate [36mnum_txs_res=[0m1 [36mnum_val_updates=[0m0
+[90m1:50PM[0m [32mINF[0m [1mexecuted block[0m [36mapp_hash=[0m67550F84F24DBEA4784599D8E164034D57184F088696A138BB5184B545CB4B69 [36mheight=[0m7 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mcommitted state[0m [36mblock_app_hash=[0mA902AFE9FCC24B62A32EC760E68BA6FFD123C80F0D9B18E5AB24C275D8BC8237 [36mheight=[0m7 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mindexed block events[0m [36mheight=[0m7 [36mmodule=[0mtxindex
+[90m1:50PM[0m [32mINF[0m [1mTimed out[0m [36mdur=[0m4994.477204 [36mheight=[0m8 [36mmodule=[0mconsensus [36mround=[0m0 [36mstep=[0mRoundStepNewHeight
+[90m1:50PM[0m [32mINF[0m [1mreceived proposal[0m [36mmodule=[0mconsensus [36mproposal=[0m"Proposal{8/0 (CF07E42769E8BDE8F66CBA8158A450CC4FDA9E61D3E20BDF02CCEDD565906D26:1:3691E5D04F53, -1) E7F5C6837188 @ 2026-12-08T13:50:46.487645473Z}" [36mproposer=[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+[90m1:50PM[0m [32mINF[0m [1mreceived complete proposal block[0m [36mhash=[0mCF07E42769E8BDE8F66CBA8158A450CC4FDA9E61D3E20BDF02CCEDD565906D26 [36mheight=[0m8 [36mmodule=[0mconsensus
+[90m1:50PM[0m [32mINF[0m [1mfinalizing commit of block[0m [36mhash=[0mCF07E42769E8BDE8F66CBA8158A450CC4FDA9E61D3E20BDF02CCEDD565906D26 [36mheight=[0m8 [36mmodule=[0mconsensus [36mnum_txs=[0m1 [36mroot=[0m67550F84F24DBEA4784599D8E164034D57184F088696A138BB5184B545CB4B69
+[90m1:50PM[0m [32mINF[0m [1mfinalized block[0m [36mblock_app_hash=[0m8F5CCFA3CF94DA84E551D2F34290919915DC74D9352AD52E4927FF64B9F9BBE9 [36mheight=[0m8 [36mmodule=[0mstate [36mnum_txs_res=[0m1 [36mnum_val_updates=[0m0
+[90m1:50PM[0m [32mINF[0m [1mexecuted block[0m [36mapp_hash=[0m8F5CCFA3CF94DA84E551D2F34290919915DC74D9352AD52E4927FF64B9F9BBE9 [36mheight=[0m8 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mcommitted state[0m [36mblock_app_hash=[0m67550F84F24DBEA4784599D8E164034D57184F088696A138BB5184B545CB4B69 [36mheight=[0m8 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mindexed block events[0m [36mheight=[0m8 [36mmodule=[0mtxindex
+[90m1:50PM[0m [32mINF[0m [1mTimed out[0m [36mdur=[0m4994.631146 [36mheight=[0m9 [36mmodule=[0mconsensus [36mround=[0m0 [36mstep=[0mRoundStepNewHeight
+[90m1:50PM[0m [32mINF[0m [1mreceived proposal[0m [36mmodule=[0mconsensus [36mproposal=[0m"Proposal{9/0 (606A5ACC1AA27F17278D4230C939A4D12359EF5534E5BEE328F4D7620A6623E6:1:6AA297F64520, -1) F5028193816E @ 2026-12-08T13:50:51.496083622Z}" [36mproposer=[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+[90m1:50PM[0m [32mINF[0m [1mreceived complete proposal block[0m [36mhash=[0m606A5ACC1AA27F17278D4230C939A4D12359EF5534E5BEE328F4D7620A6623E6 [36mheight=[0m9 [36mmodule=[0mconsensus
+[90m1:50PM[0m [32mINF[0m [1mfinalizing commit of block[0m [36mhash=[0m606A5ACC1AA27F17278D4230C939A4D12359EF5534E5BEE328F4D7620A6623E6 [36mheight=[0m9 [36mmodule=[0mconsensus [36mnum_txs=[0m1 [36mroot=[0m8F5CCFA3CF94DA84E551D2F34290919915DC74D9352AD52E4927FF64B9F9BBE9
+[90m1:50PM[0m [32mINF[0m [1mfinalized block[0m [36mblock_app_hash=[0mF105699BF2F77AC62C19D32BC98BDEFA827D19DBA2918B237C3E354DA40FB284 [36mheight=[0m9 [36mmodule=[0mstate [36mnum_txs_res=[0m1 [36mnum_val_updates=[0m0
+[90m1:50PM[0m [32mINF[0m [1mexecuted block[0m [36mapp_hash=[0mF105699BF2F77AC62C19D32BC98BDEFA827D19DBA2918B237C3E354DA40FB284 [36mheight=[0m9 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mcommitted state[0m [36mblock_app_hash=[0m8F5CCFA3CF94DA84E551D2F34290919915DC74D9352AD52E4927FF64B9F9BBE9 [36mheight=[0m9 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mindexed block events[0m [36mheight=[0m9 [36mmodule=[0mtxindex
+[90m1:50PM[0m [32mINF[0m [1mTimed out[0m [36mdur=[0m4993.872612 [36mheight=[0m10 [36mmodule=[0mconsensus [36mround=[0m0 [36mstep=[0mRoundStepNewHeight
+[90m1:50PM[0m [32mINF[0m [1mreceived proposal[0m [36mmodule=[0mconsensus [36mproposal=[0m"Proposal{10/0 (94D3115F71D9BCD3555A98AE8743D8D8511F96CDD343D69C82C5BD49F5C189EB:1:4B0A6FD72DC4, -1) 10ECE946AFB7 @ 2026-12-08T13:50:56.504975688Z}" [36mproposer=[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+[90m1:50PM[0m [32mINF[0m [1mreceived complete proposal block[0m [36mhash=[0m94D3115F71D9BCD3555A98AE8743D8D8511F96CDD343D69C82C5BD49F5C189EB [36mheight=[0m10 [36mmodule=[0mconsensus
+[90m1:50PM[0m [32mINF[0m [1mfinalizing commit of block[0m [36mhash=[0m94D3115F71D9BCD3555A98AE8743D8D8511F96CDD343D69C82C5BD49F5C189EB [36mheight=[0m10 [36mmodule=[0mconsensus [36mnum_txs=[0m1 [36mroot=[0mF105699BF2F77AC62C19D32BC98BDEFA827D19DBA2918B237C3E354DA40FB284
+[90m1:50PM[0m [32mINF[0m [1mfinalized block[0m [36mblock_app_hash=[0mA3D5D358B8E31B7B695C6F5DB9FAA12BFE71297EA113851EC5E5FF7C2AB1A8C7 [36mheight=[0m10 [36mmodule=[0mstate [36mnum_txs_res=[0m1 [36mnum_val_updates=[0m0
+[90m1:50PM[0m [32mINF[0m [1mexecuted block[0m [36mapp_hash=[0mA3D5D358B8E31B7B695C6F5DB9FAA12BFE71297EA113851EC5E5FF7C2AB1A8C7 [36mheight=[0m10 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mcommitted state[0m [36mblock_app_hash=[0mF105699BF2F77AC62C19D32BC98BDEFA827D19DBA2918B237C3E354DA40FB284 [36mheight=[0m10 [36mmodule=[0mstate
+[90m1:50PM[0m [32mINF[0m [1mindexed block events[0m [36mheight=[0m10 [36mmodule=[0mtxindex
+[90m1:51PM[0m [32mINF[0m [1mTimed out[0m [36mdur=[0m4992.462092 [36mheight=[0m11 [36mmodule=[0mconsensus [36mround=[0m0 [36mstep=[0mRoundStepNewHeight
+[90m1:51PM[0m [32mINF[0m [1mreceived proposal[0m [36mmodule=[0mconsensus [36mproposal=[0m"Proposal{11/0 (3107B185507370413F713EC4CDFE8FA82BD51257D6C0198A280F8C4C7ED2D72D:1:57A8C7D4B6A8, -1) 60320D2D9190 @ 2026-12-08T13:51:01.51481291Z}" [36mproposer=[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+[90m1:51PM[0m [32mINF[0m [1mreceived complete proposal block[0m [36mhash=[0m3107B185507370413F713EC4CDFE8FA82BD51257D6C0198A280F8C4C7ED2D72D [36mheight=[0m11 [36mmodule=[0mconsensus
+[90m1:51PM[0m [32mINF[0m [1mfinalizing commit of block[0m [36mhash=[0m3107B185507370413F713EC4CDFE8FA82BD51257D6C0198A280F8C4C7ED2D72D [36mheight=[0m11 [36mmodule=[0mconsensus [36mnum_txs=[0m1 [36mroot=[0mA3D5D358B8E31B7B695C6F5DB9FAA12BFE71297EA113851EC5E5FF7C2AB1A8C7
+[90m1:51PM[0m [32mINF[0m [1mfinalized block[0m [36mblock_app_hash=[0m75964D3CF15735067F3ED582F8C25DDDF8A49D9A35C1849C5FF999F4501BA4FA [36mheight=[0m11 [36mmodule=[0mstate [36mnum_txs_res=[0m1 [36mnum_val_updates=[0m0
+[90m1:51PM[0m [32mINF[0m [1mexecuted block[0m [36mapp_hash=[0m75964D3CF15735067F3ED582F8C25DDDF8A49D9A35C1849C5FF999F4501BA4FA [36mheight=[0m11 [36mmodule=[0mstate
+[90m1:51PM[0m [32mINF[0m [1mcommitted state[0m [36mblock_app_hash=[0mA3D5D358B8E31B7B695C6F5DB9FAA12BFE71297EA113851EC5E5FF7C2AB1A8C7 [36mheight=[0m11 [36mmodule=[0mstate
+[90m1:51PM[0m [32mINF[0m [1mindexed block events[0m [36mheight=[0m11 [36mmodule=[0mtxindex
+[90m1:51PM[0m [32mINF[0m [1mEnsure peers[0m [36mmodule=[0mpex [36mnumDialing=[0m0 [36mnumInPeers=[0m0 [36mnumOutPeers=[0m0 [36mnumToDial=[0m10
+[90m1:51PM[0m [32mINF[0m [1mNo addresses to dial. Falling back to seeds[0m [36mmodule=[0mpex
+[90m1:51PM[0m [32mINF[0m [1mTimed out[0m [36mdur=[0m4993.629161 [36mheight=[0m12 [36mmodule=[0mconsensus [36mround=[0m0 [36mstep=[0mRoundStepNewHeight
+[90m1:51PM[0m [32mINF[0m [1mreceived proposal[0m [36mmodule=[0mconsensus [36mproposal=[0m"Proposal{12/0 (2AC19E1B7701365247DFCD0F40751FAF88AA6081DB3572A0DCA341B56F9DB9D6:1:267CBFFA6291, -1) 6A8FB5002295 @ 2026-12-08T13:51:06.523692053Z}" [36mproposer=[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+[90m1:51PM[0m [32mINF[0m [1mreceived complete proposal block[0m [36mhash=[0m2AC19E1B7701365247DFCD0F40751FAF88AA6081DB3572A0DCA341B56F9DB9D6 [36mheight=[0m12 [36mmodule=[0mconsensus
+[90m1:51PM[0m [32mINF[0m [1mfinalizing commit of block[0m [36mhash=[0m2AC19E1B7701365247DFCD0F40751FAF88AA6081DB3572A0DCA341B56F9DB9D6 [36mheight=[0m12 [36mmodule=[0mconsensus [36mnum_txs=[0m1 [36mroot=[0m75964D3CF15735067F3ED582F8C25DDDF8A49D9A35C1849C5FF999F4501BA4FA
+[90m1:51PM[0m [32mINF[0m [1mfinalized block[0m [36mblock_app_hash=[0m8A62428D97CC1DFFA0066C9C8B2CF54813475078DE9D3659305CDB2122191B9C [36mheight=[0m12 [36mmodule=[0mstate [36mnum_txs_res=[0m1 [36mnum_val_updates=[0m0
+[90m1:51PM[0m [32mINF[0m [1mexecuted block[0m [36mapp_hash=[0m8A62428D97CC1DFFA0066C9C8B2CF54813475078DE9D3659305CDB2122191B9C [36mheight=[0m12 [36mmodule=[0mstate
+[90m1:51PM[0m [32mINF[0m [1mcommitted state[0m [36mblock_app_hash=[0m75964D3CF15735067F3ED582F8C25DDDF8A49D9A35C1849C5FF999F4501BA4FA [36mheight=[0m12 [36mmodule=[0mstate
+[90m1:51PM[0m [32mINF[0m [1mindexed block events[0m [36mheight=[0m12 [36mmodule=[0mtxindex
+[90m1:51PM[0m [32mINF[0m [1mcaught signal[0m [36mmodule=[0mserver [36msignal=[0mterminated
+[90m1:51PM[0m [32mINF[0m [1mstopping API server...[0m [36maddress=[0mtcp://127.0.0.1:1317 [36mmodule=[0mapi-server
+[90m1:51PM[0m [32mINF[0m [1mRPC HTTP server stopped[0m [36merr=[0m"accept tcp 127.0.0.1:1317: use of closed network connection" [36mmodule=[0mapi-server
+[90m1:51PM[0m [32mINF[0m [1mstopping gRPC server...[0m [36maddress=[0mlocalhost:9090 [36mmodule=[0mgrpc-server
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0mNode [36mmodule=[0mserver [36mmsg=[0m"Stopping Node service"
+[90m1:51PM[0m [32mINF[0m [1mStopping Node[0m [36mmodule=[0mserver
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0mEventBus [36mmodule=[0mevents [36mmsg=[0m"Stopping EventBus service"
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0mPubSub [36mmodule=[0mpubsub [36mmsg=[0m"Stopping PubSub service"
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0mIndexerService [36mmodule=[0mtxindex [36mmsg=[0m"Stopping IndexerService service"
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0m"P2P Switch" [36mmodule=[0mp2p [36mmsg=[0m"Stopping P2P Switch service"
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0mMempool [36mmodule=[0mmempool [36mmsg=[0m"Stopping Mempool service"
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0mReactor [36mmodule=[0mblocksync [36mmsg=[0m"Stopping Reactor service"
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0mConsensusReactor [36mmodule=[0mconsensus [36mmsg=[0m"Stopping Consensus service"
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0mConsensusState [36mmodule=[0mconsensus [36mmsg=[0m"Stopping State service"
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0mTimeoutTicker [36mmodule=[0mconsensus [36mmsg=[0m"Stopping TimeoutTicker service"
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0mbaseWAL [36mmodule=[0mconsensus [36mmsg=[0m"Stopping baseWAL service" [36mwal=[0m/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/data/cs.wal/wal
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0mGroup [36mmodule=[0mconsensus [36mmsg=[0m"Stopping Group service" [36mwal=[0m/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/data/cs.wal/wal
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0mEvidence [36mmodule=[0mevidence [36mmsg=[0m"Stopping Evidence service"
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0mStateSync [36mmodule=[0mstatesync [36mmsg=[0m"Stopping StateSync service"
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mimpl=[0mPEX [36mmodule=[0mpex [36mmsg=[0m"Stopping PEX service"
+[90m1:51PM[0m [32mINF[0m [1mservice stop[0m [36mbook=[0m/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/config/addrbook.json [36mimpl=[0mAddrBook [36mmodule=[0mp2p [36mmsg=[0m"Stopping AddrBook service"
+[90m1:51PM[0m [31mERR[0m [1mStopped accept routine, as transport is closed[0m [36mmodule=[0mp2p [36mnumPeers=[0m0
+[90m1:51PM[0m [32mINF[0m [1mSaving AddrBook to file[0m [36mbook=[0m/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/config/addrbook.json [36mmodule=[0mp2p [36msize=[0m0
+[90m1:51PM[0m [32mINF[0m [1mClosing rpc listener[0m [36mlistener=[0m{"Listener":{}} [36mmodule=[0mserver
+[90m1:51PM[0m [32mINF[0m [1mRPC HTTP server stopped[0m [36merr=[0m"accept tcp 127.0.0.1:26657: use of closed network connection" [36mmodule=[0mrpc-server
+[90m1:51PM[0m [31mERR[0m [1mError serving server[0m [36merr=[0m"accept tcp 127.0.0.1:26657: use of closed network connection" [36mmodule=[0mserver
+[90m1:51PM[0m [32mINF[0m [1mClosing blockstore[0m [36mmodule=[0mserver
+[90m1:51PM[0m [32mINF[0m [1mClosing statestore[0m [36mmodule=[0mserver
+[90m1:51PM[0m [32mINF[0m [1mClosing evidencestore[0m [36mmodule=[0mserver
+[90m1:51PM[0m [32mINF[0m [1mClosing application.db[0m [36mmodule=[0mbaseapp
+[90m1:51PM[0m [32mINF[0m [1mClosing snapshots/metadata.db[0m [36mmodule=[0mbaseapp
+[90m1:51PM[0m [32mINF[0m [1mClosing application.db[0m [36mmodule=[0mbaseapp
+[90m1:51PM[0m [32mINF[0m [1mClosing snapshots/metadata.db[0m [36mmodule=[0mbaseapp
+[90m1:51PM[0m [31mERR[0m [1mleveldb: closed
+leveldb: closed[0m [36mmodule=[0mserver

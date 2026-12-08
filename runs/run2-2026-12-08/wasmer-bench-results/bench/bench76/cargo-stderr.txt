@@ -1,0 +1,33 @@
+[1m[91merror[E0277][0m[1m: the trait bound `wasmer::Engine: From<Singlepass>` is not satisfied[0m
+   [1m[94m--> [0msrc/main.rs:12:28
+    [1m[94m|[0m
+[1m[94m 12[0m [1m[94m|[0m     let store = Store::new(compiler);
+    [1m[94m|[0m                 [1m[94m----------[0m [1m[91m^^^^^^^^[0m [1m[91mthe trait `From<Singlepass>` is not implemented for `wasmer::Engine`[0m
+    [1m[94m|[0m                 [1m[94m|[0m
+    [1m[94m|[0m                 [1m[94mrequired by a bound introduced by this call[0m
+    [1m[94m|[0m
+[1m[96mhelp[0m: `wasmer::Engine` implements trait `From<T>`
+   [1m[94m--> [0m/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmer-7.6.0/src/backend/sys/entities/engine.rs:234:1
+    [1m[94m|[0m
+[1m[94m234[0m [1m[94m|[0m impl From<Engine> for crate::Engine {
+    [1m[94m|[0m [1m[96m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[96m`From<wasmer::sys::engine::Engine>`[0m
+[1m[94m...[0m
+[1m[94m243[0m [1m[94m|[0m impl From<&Engine> for crate::Engine {
+    [1m[94m|[0m [1m[96m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[96m`From<&wasmer::sys::engine::Engine>`[0m
+[1m[94m...[0m
+[1m[94m252[0m [1m[94m|[0m impl From<EngineBuilder> for crate::Engine {
+    [1m[94m|[0m [1m[96m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[96m`From<EngineBuilder>`[0m
+[1m[94m...[0m
+[1m[94m262[0m [1m[94m|[0m impl From<wasmer_compiler_cranelift::Cranelift> for crate::Engine {
+    [1m[94m|[0m [1m[96m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[96m`From<wasmer::sys::Cranelift>`[0m
+    [1m[94m= [0m[1mnote[0m: required for `Singlepass` to implement `Into<wasmer::Engine>`
+[1m[92mnote[0m: required by a bound in `wasmer::Store::new`
+   [1m[94m--> [0m/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmer-7.6.0/src/entities/store/mod.rs:61:29
+    [1m[94m|[0m
+[1m[94m 59[0m [1m[94m|[0m impl Store {
+[1m[94m 60[0m [1m[94m|[0m     /// Creates a new `Store` with a specific [`Engine`].
+[1m[94m 61[0m [1m[94m|[0m     pub fn new(engine: impl Into<Engine>) -> Self {
+    [1m[94m|[0m                             [1m[92m^^^^^^^^^^^^[0m [1m[92mrequired by this bound in `Store::new`[0m
+
+[1mFor more information about this error, try `rustc --explain E0277`.[0m
+[1m[91merror[0m: could not compile `wasmer-bench` (bin "wasmer-bench") due to 1 previous error

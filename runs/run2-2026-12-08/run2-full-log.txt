@@ -1,0 +1,721 @@
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	﻿2026-12-08T13:49:56.3973658Z Current runner version: '2.338.2'
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.3993001Z ##[group]Runner Image Provisioner
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.3993727Z Hosted Compute Agent
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.3994187Z Version: 20261111.635
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.3994769Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.3995801Z Build Date: 2026-11-11T01:49:01Z
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.3996406Z Worker ID: {2f9b7f7e-fe86-4ae3-a3a4-c66df3bde95b}
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.3997038Z Region: centralus
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.3997479Z Cloud: Azure
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.3997932Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.3999128Z ##[group]Operating System
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.3999606Z Ubuntu
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4000044Z 26.04.1
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4000451Z LTS
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4000940Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4001432Z ##[group]Runner Image
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4001885Z Image: ubuntu-26.04
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4002351Z Version: 20261129.15.1
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4003167Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4004559Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4005569Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4006580Z ##[group]GITHUB_TOKEN Permissions
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4008385Z Contents: read
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4008935Z Metadata: read
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4009427Z Packages: read
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4009875Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4011532Z Secret source: Actions
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4012680Z Cache mode: write
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4013262Z Prepare workflow directory
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4385311Z Prepare all required actions
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.4450252Z Getting action download info
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.7142177Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.7817166Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+Single-node fetchd chain (image v0.15.2-rc0)	Set up job	2026-12-08T13:49:56.9553648Z Complete job name: Single-node fetchd chain (image v0.15.2-rc0)
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	﻿2026-12-08T13:49:57.0079287Z ##[group]Run actions/checkout@v4
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0080032Z with:
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0080445Z   repository: solpret/fetchd-hfd01-poc-2026-12-08
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0083008Z   token: ***
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0083397Z   ssh-strict: true
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0083753Z   ssh-user: git
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0084098Z   persist-credentials: true
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0084535Z   clean: true
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0085211Z   sparse-checkout-cone-mode: true
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0085681Z   fetch-depth: 1
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0086036Z   fetch-tags: false
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0086386Z   show-progress: true
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0086765Z   lfs: false
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0087106Z   submodules: false
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0087473Z   set-safe-directory: true
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0087902Z   allow-unsafe-pr-checkout: false
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0088449Z env:
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0088814Z   MAX_SIZE: L
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.0089157Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2376019Z Syncing repository: solpret/fetchd-hfd01-poc-2026-12-08
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2378501Z ##[group]Getting Git version info
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2379226Z Working directory is '/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08'
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2380233Z [command]/usr/bin/git version
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2388828Z git version 2.56.1
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2406748Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2412855Z Temporarily overriding HOME='/home/runner/work/_temp/71eb758a-2691-4e00-b36d-3207ef138a3c' before making global git config changes
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2414353Z Adding repository directory to the temporary git global config as a safe directory
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2417356Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2468451Z Deleting the contents of '/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08'
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2470092Z ##[group]Initializing the repository
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2474083Z [command]/usr/bin/git init /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2557183Z hint: Using 'master' as the name for the initial branch. This default branch name
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2558523Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2559818Z hint: to use in all of your new repositories, which will suppress this warning,
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2560737Z hint: call:
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2561382Z hint:
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2562154Z hint: 	git config --global init.defaultBranch <name>
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2562984Z hint:
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2563838Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2565241Z hint: 'development'. The just-created branch can be renamed via this command:
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2566612Z hint:
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2567358Z hint: 	git branch -m <name>
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2568109Z hint:
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2569080Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2571015Z Initialized empty Git repository in /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/.git/
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2576960Z [command]/usr/bin/git remote add origin https://github.com/solpret/fetchd-hfd01-poc-2026-12-08
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2617493Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2618774Z ##[group]Disabling automatic garbage collection
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2620116Z [command]/usr/bin/git config --local gc.auto 0
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2644006Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2644759Z ##[group]Setting up auth
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2649210Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.2679265Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.3033583Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.3062294Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.3261388Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.3285870Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.3452273Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.3482710Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.3483524Z ##[group]Fetching the repository
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.3490578Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +54b0b822162ac59deab240bc4b66f1006028b30e:refs/remotes/origin/main
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.6743566Z From https://github.com/solpret/fetchd-hfd01-poc-2026-12-08
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.6744834Z  * [new ref]         54b0b822162ac59deab240bc4b66f1006028b30e -> origin/main
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.6748573Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.6749373Z ##[group]Determining the checkout info
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.6750873Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.6756689Z [command]/usr/bin/git sparse-checkout disable
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.6804019Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.6828270Z ##[group]Checking out the ref
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.6840485Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.6897611Z Switched to a new branch 'main'
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.6902302Z branch 'main' set up to track 'origin/main'.
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.6904622Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.6937371Z [command]/usr/bin/git log -1 --format=%H
+Single-node fetchd chain (image v0.15.2-rc0)	Run actions/checkout@v4	2026-12-08T13:49:57.6954157Z 54b0b822162ac59deab240bc4b66f1006028b30e
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	﻿2026-12-08T13:49:57.7123354Z ##[group]Run bash run_chain.sh
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:49:57.7124020Z ^[[36;1mbash run_chain.sh^[[0m
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:49:57.7146701Z shell: /usr/bin/bash -e {0}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:49:57.7147209Z env:
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:49:57.7147589Z   MAX_SIZE: L
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:49:57.7147933Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:49:57.7253365Z [13:49:57] pulling fetchai/fetchd:v0.15.2-rc0-8c9efb4-musl
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:00.9146436Z Digest: sha256:214f4fec569baea127760d2cadcd963f0a9c51ddc2df220a8cb6adb27896f349
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:00.9147944Z Status: Downloaded newer image for fetchai/fetchd:v0.15.2-rc0-8c9efb4-musl
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:00.9148731Z docker.io/fetchai/fetchd:v0.15.2-rc0-8c9efb4-musl
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:04.9882692Z [13:50:04] binary: /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/fetchd: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), static-pie linked, Bu
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1616053Z build_deps:
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1616809Z - cel.dev/expr@v0.25.1
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1617502Z - cloud.google.com/go@v0.120.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1618265Z - cloud.google.com/go/auth@v0.16.4
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1618788Z - cloud.google.com/go/auth/oauth2adapt@v0.2.8
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1619322Z - cloud.google.com/go/compute/metadata@v0.9.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1619865Z - cloud.google.com/go/iam@v1.5.2
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1620325Z - cloud.google.com/go/monitoring@v1.24.2
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1620818Z - cloud.google.com/go/storage@v1.50.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1621600Z - cosmossdk.io/api@v0.9.2 => github.com/fetchai/cosmos-sdk/api@v0.0.0-20260511202058-5a24a3348e83
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1623093Z - cosmossdk.io/client/v2@v2.0.0-beta.9
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1623629Z - cosmossdk.io/collections@v1.4.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1624058Z - cosmossdk.io/core@v0.11.3
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1624467Z - cosmossdk.io/depinject@v1.2.1
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1625016Z - cosmossdk.io/errors@v1.1.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1625484Z - cosmossdk.io/log@v1.6.1
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1625875Z - cosmossdk.io/math@v1.5.3
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1626343Z - cosmossdk.io/schema@v1.1.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1626838Z - cosmossdk.io/store@v1.1.2
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1627274Z - cosmossdk.io/tools/confix@v0.1.2
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1627727Z - cosmossdk.io/x/circuit@v0.1.1
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1628258Z - cosmossdk.io/x/evidence@v0.2.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1629335Z - cosmossdk.io/x/feegrant@v0.2.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1629763Z - cosmossdk.io/x/nft@v0.2.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1630181Z - cosmossdk.io/x/tx@v0.14.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1630694Z - cosmossdk.io/x/upgrade@v0.2.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1631163Z - filippo.io/edwards25519@v1.1.1
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1631911Z - github.com/99designs/keyring@v1.2.2 => github.com/cosmos/keyring@v1.2.0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1632754Z - github.com/CosmWasm/wasmd@v0.61.11 => github.com/fetchai/cosmos-wasmd-priv-dec-1-2026@v0.61.17-rc.4
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.1633713Z - github.com/CosmWasm/wasmvm/v3@v3.0.10-rc.4 => github.com/fetchai/cosmos-wasmvm-priv-dec-1-2026/v3@v3.0.10-rc.4
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.3283205Z WARN: crisis.constant_fee.denom not found, skipping
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.3285475Z genesis denoms -> afet (staking/mint/gov/crisis)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.3344312Z [13:50:05] bond_denom=afet OK
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:05.6315612Z [13:50:05] tester: fetch1z79xw2x2z2mg7uzufjtr6st4v9wz56klrshae3
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:06.1941029Z File at /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/chain-home/config/genesis.json is a valid genesis file
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:06.1996659Z [13:50:06] starting node
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:18.4487023Z [13:50:18] chain up at height 2
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:18.5870046Z {"code_upload_access":{"permission":"Everybody","addresses":[]},"instantiate_default_permission":"Everybody"}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:18.5944741Z [13:50:18] === STORE baseline (modules/baseline.wasm, 107B, sha256 5403d1cd5cedca3d...) ===
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:18.7890251Z [13:50:18] broadcast rc=0 wall=0.148s txhash=E15D60353EC3F176477154BC1630261F7CA12E0C87E0306CF33E878F9AEA81A3
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:18.7908710Z {"height":"0","txhash":"E15D60353EC3F176477154BC1630261F7CA12E0C87E0306CF33E878F9AEA81A3","codespace":"","code":0,"data":"","raw_log":"","logs":[],"info":"","gas_wanted":"0","gas_used":"0","tx":null,"timestamp":"","events":[]}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:23.4297120Z [13:50:23] included height=3 inclusion_wall=4.758s block_time_gap=5.008s (h0=2 2026-12-08T13:50:11.434065948Z -> h1 2026-12-08T13:50:16.441587371Z)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:23.4633139Z [13:50:23] === STORE A-S (modules/A-S.wasm, 1645B, sha256 e423baf123170af0...) ===
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:23.6719357Z [13:50:23] broadcast rc=0 wall=0.161s txhash=BF2F8EF498C9C96EE1C280DF3CEF0B3A3E4ADD992FA6CC705C015217CEEC9F4C
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:23.6738197Z {"height":"0","txhash":"BF2F8EF498C9C96EE1C280DF3CEF0B3A3E4ADD992FA6CC705C015217CEEC9F4C","codespace":"","code":0,"data":"","raw_log":"","logs":[],"info":"","gas_wanted":"0","gas_used":"0","tx":null,"timestamp":"","events":[]}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:28.2771611Z [13:50:28] included height=4 inclusion_wall=4.742s block_time_gap=5.009s (h0=3 2026-12-08T13:50:16.441587371Z -> h1 2026-12-08T13:50:21.450617146Z)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:28.3060688Z [13:50:28] === STORE C-S (modules/C-S.wasm, 2413B, sha256 b606d524c5d73d82...) ===
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:28.5067468Z [13:50:28] broadcast rc=0 wall=0.156s txhash=495B9A364CF43772C031B75EF66881C54F9C7674E46C76E7A404ADF694A619A0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:28.5085832Z {"height":"0","txhash":"495B9A364CF43772C031B75EF66881C54F9C7674E46C76E7A404ADF694A619A0","codespace":"","code":0,"data":"","raw_log":"","logs":[],"info":"","gas_wanted":"0","gas_used":"0","tx":null,"timestamp":"","events":[]}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:33.1161733Z [13:50:33] included height=5 inclusion_wall=4.741s block_time_gap=5.008s (h0=4 2026-12-08T13:50:21.450617146Z -> h1 2026-12-08T13:50:26.458959478Z)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:33.1460341Z [13:50:33] === STORE B-S (modules/B-S.wasm, 1645B, sha256 89ff50a3aec90e3e...) ===
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:33.3427465Z [13:50:33] broadcast rc=0 wall=0.152s txhash=750355F138AB37D4990C3D2CDDA1E99655D1FFF139B65CEAB52EEF7B9EBF0A09
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:33.3445715Z {"height":"0","txhash":"750355F138AB37D4990C3D2CDDA1E99655D1FFF139B65CEAB52EEF7B9EBF0A09","codespace":"","code":0,"data":"","raw_log":"","logs":[],"info":"","gas_wanted":"0","gas_used":"0","tx":null,"timestamp":"","events":[]}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:37.9532456Z [13:50:37] included height=6 inclusion_wall=4.736s block_time_gap=5.009s (h0=5 2026-12-08T13:50:26.458959478Z -> h1 2026-12-08T13:50:31.467944621Z)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:37.9832201Z [13:50:37] === STORE A-M (modules/A-M.wasm, 15469B, sha256 bcd41da6a6af6e64...) ===
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:38.1873785Z [13:50:38] broadcast rc=0 wall=0.157s txhash=97C2BCE4E60CF66288974305873626A48A1ADC3410166AF9F7AD39BFE570901F
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:38.1897582Z {"height":"0","txhash":"97C2BCE4E60CF66288974305873626A48A1ADC3410166AF9F7AD39BFE570901F","codespace":"","code":0,"data":"","raw_log":"","logs":[],"info":"","gas_wanted":"0","gas_used":"0","tx":null,"timestamp":"","events":[]}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:42.7956291Z [13:50:42] included height=7 inclusion_wall=4.741s block_time_gap=5.008s (h0=6 2026-12-08T13:50:31.467944621Z -> h1 2026-12-08T13:50:36.476089722Z)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:42.8260835Z [13:50:42] === STORE C-M (modules/C-M.wasm, 27759B, sha256 adc21679578b77b2...) ===
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:43.0236921Z [13:50:43] broadcast rc=0 wall=0.152s txhash=9F91DC36ED6186FF23A4E3071AD86079AD9362DA160024BB8AAE77274641A0A1
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:43.0253423Z {"height":"0","txhash":"9F91DC36ED6186FF23A4E3071AD86079AD9362DA160024BB8AAE77274641A0A1","codespace":"","code":0,"data":"","raw_log":"","logs":[],"info":"","gas_wanted":"0","gas_used":"0","tx":null,"timestamp":"","events":[]}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:47.6805761Z [13:50:47] included height=8 inclusion_wall=4.776s block_time_gap=5.008s (h0=7 2026-12-08T13:50:36.476089722Z -> h1 2026-12-08T13:50:41.48438698Z)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:47.7165356Z [13:50:47] === STORE B-M (modules/B-M.wasm, 15469B, sha256 5acd743d7ccfd606...) ===
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:47.9487619Z [13:50:47] broadcast rc=0 wall=0.176s txhash=4B0531495511AA034F17614814820E1EA2D9C93630E99431926B49491E7B5577
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:47.9516549Z {"height":"0","txhash":"4B0531495511AA034F17614814820E1EA2D9C93630E99431926B49491E7B5577","codespace":"","code":0,"data":"","raw_log":"","logs":[],"info":"","gas_wanted":"0","gas_used":"0","tx":null,"timestamp":"","events":[]}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:52.5911001Z [13:50:52] included height=9 inclusion_wall=4.798s block_time_gap=5.008s (h0=8 2026-12-08T13:50:41.48438698Z -> h1 2026-12-08T13:50:46.492763866Z)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:52.6207244Z [13:50:52] === STORE A-L (modules/A-L.wasm, 55407B, sha256 69cd382220dbaa33...) ===
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:52.8221898Z [13:50:52] broadcast rc=0 wall=0.156s txhash=E89FDF9B50C2958C5480B3077C8AB7CF6ABD38A538D9D0CFDBBF50E76A563680
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:52.8241133Z {"height":"0","txhash":"E89FDF9B50C2958C5480B3077C8AB7CF6ABD38A538D9D0CFDBBF50E76A563680","codespace":"","code":0,"data":"","raw_log":"","logs":[],"info":"","gas_wanted":"0","gas_used":"0","tx":null,"timestamp":"","events":[]}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:57.4576592Z [13:50:57] included height=10 inclusion_wall=4.766s block_time_gap=5.008s (h0=9 2026-12-08T13:50:46.492763866Z -> h1 2026-12-08T13:50:51.500690863Z)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:57.4871840Z [13:50:57] === STORE C-L (modules/C-L.wasm, 104559B, sha256 c0fb7f80c13d947b...) ===
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:57.7028059Z [13:50:57] broadcast rc=0 wall=0.165s txhash=569B2E235AD969A495D72A2E87A019D065481372353E6A2CA0DB7EDC0354610C
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:50:57.7048013Z {"height":"0","txhash":"569B2E235AD969A495D72A2E87A019D065481372353E6A2CA0DB7EDC0354610C","codespace":"","code":0,"data":"","raw_log":"","logs":[],"info":"","gas_wanted":"0","gas_used":"0","tx":null,"timestamp":"","events":[]}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:02.3376982Z [13:51:02] included height=11 inclusion_wall=4.776s block_time_gap=5.010s (h0=10 2026-12-08T13:50:51.500690863Z -> h1 2026-12-08T13:50:56.510468224Z)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:02.3709393Z [13:51:02] === STORE B-L (modules/B-L.wasm, 55407B, sha256 8780faa78bd2bc0b...) ===
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:02.5828963Z [13:51:02] broadcast rc=0 wall=0.165s txhash=D3AFA8A86947B986A8920B100CD4DEDB585F30F5500547B06442959E9ED1DC77
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:02.5847889Z {"height":"0","txhash":"D3AFA8A86947B986A8920B100CD4DEDB585F30F5500547B06442959E9ED1DC77","codespace":"","code":0,"data":"","raw_log":"","logs":[],"info":"","gas_wanted":"0","gas_used":"0","tx":null,"timestamp":"","events":[]}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.2535715Z [13:51:07] included height=12 inclusion_wall=4.810s block_time_gap=5.009s (h0=11 2026-12-08T13:50:56.510468224Z -> h1 2026-12-08T13:51:01.519524925Z)
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.2791109Z [13:51:07] === RESULTS ===
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.2808501Z {"name": "baseline", "file": "modules/baseline.wasm", "sha256": "5403d1cd5cedca3d610c980036e6e15cd64e243d80894a08f6d514f5fe7bc51f", "bytes": 107, "broadcast_wall_s": 0.148, "txhash": "E15D60353EC3F176477154BC1630261F7CA12E0C87E0306CF33E878F9AEA81A3", "inclusion_wall_s": 4.758, "included_height": 3, "block_time_gap_s": 5.008, "status": "INCLUDED"}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.2810999Z {"name": "A-S", "file": "modules/A-S.wasm", "sha256": "e423baf123170af0c5b5ef09e68e787df196a55ed670dddcf7be84beb77508cb", "bytes": 1645, "broadcast_wall_s": 0.161, "txhash": "BF2F8EF498C9C96EE1C280DF3CEF0B3A3E4ADD992FA6CC705C015217CEEC9F4C", "inclusion_wall_s": 4.742, "included_height": 4, "block_time_gap_s": 5.009, "status": "INCLUDED"}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.2818995Z {"name": "C-S", "file": "modules/C-S.wasm", "sha256": "b606d524c5d73d82eec121056cd673bcdbbcacde02ffdb23fcd37a66d4dc0cce", "bytes": 2413, "broadcast_wall_s": 0.156, "txhash": "495B9A364CF43772C031B75EF66881C54F9C7674E46C76E7A404ADF694A619A0", "inclusion_wall_s": 4.741, "included_height": 5, "block_time_gap_s": 5.008, "status": "INCLUDED"}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.2821152Z {"name": "B-S", "file": "modules/B-S.wasm", "sha256": "89ff50a3aec90e3e087f2b6a1a4b3f39878331cc565a6c4f77b5ad6a6777c37a", "bytes": 1645, "broadcast_wall_s": 0.152, "txhash": "750355F138AB37D4990C3D2CDDA1E99655D1FFF139B65CEAB52EEF7B9EBF0A09", "inclusion_wall_s": 4.736, "included_height": 6, "block_time_gap_s": 5.009, "status": "INCLUDED"}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.2823502Z {"name": "A-M", "file": "modules/A-M.wasm", "sha256": "bcd41da6a6af6e6419318d5915fc0c64d1ff681c312610246aa008877b604f42", "bytes": 15469, "broadcast_wall_s": 0.157, "txhash": "97C2BCE4E60CF66288974305873626A48A1ADC3410166AF9F7AD39BFE570901F", "inclusion_wall_s": 4.741, "included_height": 7, "block_time_gap_s": 5.008, "status": "INCLUDED"}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.2826368Z {"name": "C-M", "file": "modules/C-M.wasm", "sha256": "adc21679578b77b21258d03301aafb9cde807aec1df22c7ec21ff0a7e2b2c47c", "bytes": 27759, "broadcast_wall_s": 0.152, "txhash": "9F91DC36ED6186FF23A4E3071AD86079AD9362DA160024BB8AAE77274641A0A1", "inclusion_wall_s": 4.776, "included_height": 8, "block_time_gap_s": 5.008, "status": "INCLUDED"}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.2828547Z {"name": "B-M", "file": "modules/B-M.wasm", "sha256": "5acd743d7ccfd6067989ac662e40259ffca2c63fc75f032d9b5546fe6536c7e5", "bytes": 15469, "broadcast_wall_s": 0.176, "txhash": "4B0531495511AA034F17614814820E1EA2D9C93630E99431926B49491E7B5577", "inclusion_wall_s": 4.798, "included_height": 9, "block_time_gap_s": 5.008, "status": "INCLUDED"}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.2830753Z {"name": "A-L", "file": "modules/A-L.wasm", "sha256": "69cd382220dbaa334993a6f9b0f601dfbb14b3cf00ca7d78187983bf6bdad49a", "bytes": 55407, "broadcast_wall_s": 0.156, "txhash": "E89FDF9B50C2958C5480B3077C8AB7CF6ABD38A538D9D0CFDBBF50E76A563680", "inclusion_wall_s": 4.766, "included_height": 10, "block_time_gap_s": 5.008, "status": "INCLUDED"}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.2832860Z {"name": "C-L", "file": "modules/C-L.wasm", "sha256": "c0fb7f80c13d947b828809ffe7f6782ca329b372c65d761d78d6ac615dcf01de", "bytes": 104559, "broadcast_wall_s": 0.165, "txhash": "569B2E235AD969A495D72A2E87A019D065481372353E6A2CA0DB7EDC0354610C", "inclusion_wall_s": 4.776, "included_height": 11, "block_time_gap_s": 5.01, "status": "INCLUDED"}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.2835996Z {"name": "B-L", "file": "modules/B-L.wasm", "sha256": "8780faa78bd2bc0ba9e503eb1cf1d3067e6e804c709e9f86acfc33a285975307", "bytes": 55407, "broadcast_wall_s": 0.165, "txhash": "D3AFA8A86947B986A8920B100CD4DEDB585F30F5500547B06442959E9ED1DC77", "inclusion_wall_s": 4.81, "included_height": 12, "block_time_gap_s": 5.009, "status": "INCLUDED"}
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.2990322Z [13:51:07] final height: 12
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3011808Z [13:51:07] node log tail:
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3035985Z ^[[90m1:50PM^[[0m ^[[32mINF^[[0m ^[[1mfinalized block^[[0m ^[[36mblock_app_hash=^[[0mF105699BF2F77AC62C19D32BC98BDEFA827D19DBA2918B237C3E354DA40FB284 ^[[36mheight=^[[0m9 ^[[36mmodule=^[[0mstate ^[[36mnum_txs_res=^[[0m1 ^[[36mnum_val_updates=^[[0m0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3037315Z ^[[90m1:50PM^[[0m ^[[32mINF^[[0m ^[[1mexecuted block^[[0m ^[[36mapp_hash=^[[0mF105699BF2F77AC62C19D32BC98BDEFA827D19DBA2918B237C3E354DA40FB284 ^[[36mheight=^[[0m9 ^[[36mmodule=^[[0mstate
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3038338Z ^[[90m1:50PM^[[0m ^[[32mINF^[[0m ^[[1mcommitted state^[[0m ^[[36mblock_app_hash=^[[0m8F5CCFA3CF94DA84E551D2F34290919915DC74D9352AD52E4927FF64B9F9BBE9 ^[[36mheight=^[[0m9 ^[[36mmodule=^[[0mstate
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3039153Z ^[[90m1:50PM^[[0m ^[[32mINF^[[0m ^[[1mindexed block events^[[0m ^[[36mheight=^[[0m9 ^[[36mmodule=^[[0mtxindex
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3040072Z ^[[90m1:50PM^[[0m ^[[32mINF^[[0m ^[[1mTimed out^[[0m ^[[36mdur=^[[0m4993.872612 ^[[36mheight=^[[0m10 ^[[36mmodule=^[[0mconsensus ^[[36mround=^[[0m0 ^[[36mstep=^[[0mRoundStepNewHeight
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3041702Z ^[[90m1:50PM^[[0m ^[[32mINF^[[0m ^[[1mreceived proposal^[[0m ^[[36mmodule=^[[0mconsensus ^[[36mproposal=^[[0m"Proposal{10/0 (94D3115F71D9BCD3555A98AE8743D8D8511F96CDD343D69C82C5BD49F5C189EB:1:4B0A6FD72DC4, -1) 10ECE946AFB7 @ 2026-12-08T13:50:56.504975688Z}" ^[[36mproposer=^[[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3043012Z ^[[90m1:50PM^[[0m ^[[32mINF^[[0m ^[[1mreceived complete proposal block^[[0m ^[[36mhash=^[[0m94D3115F71D9BCD3555A98AE8743D8D8511F96CDD343D69C82C5BD49F5C189EB ^[[36mheight=^[[0m10 ^[[36mmodule=^[[0mconsensus
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3044200Z ^[[90m1:50PM^[[0m ^[[32mINF^[[0m ^[[1mfinalizing commit of block^[[0m ^[[36mhash=^[[0m94D3115F71D9BCD3555A98AE8743D8D8511F96CDD343D69C82C5BD49F5C189EB ^[[36mheight=^[[0m10 ^[[36mmodule=^[[0mconsensus ^[[36mnum_txs=^[[0m1 ^[[36mroot=^[[0mF105699BF2F77AC62C19D32BC98BDEFA827D19DBA2918B237C3E354DA40FB284
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3045762Z ^[[90m1:50PM^[[0m ^[[32mINF^[[0m ^[[1mfinalized block^[[0m ^[[36mblock_app_hash=^[[0mA3D5D358B8E31B7B695C6F5DB9FAA12BFE71297EA113851EC5E5FF7C2AB1A8C7 ^[[36mheight=^[[0m10 ^[[36mmodule=^[[0mstate ^[[36mnum_txs_res=^[[0m1 ^[[36mnum_val_updates=^[[0m0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3049750Z ^[[90m1:50PM^[[0m ^[[32mINF^[[0m ^[[1mexecuted block^[[0m ^[[36mapp_hash=^[[0mA3D5D358B8E31B7B695C6F5DB9FAA12BFE71297EA113851EC5E5FF7C2AB1A8C7 ^[[36mheight=^[[0m10 ^[[36mmodule=^[[0mstate
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3050863Z ^[[90m1:50PM^[[0m ^[[32mINF^[[0m ^[[1mcommitted state^[[0m ^[[36mblock_app_hash=^[[0mF105699BF2F77AC62C19D32BC98BDEFA827D19DBA2918B237C3E354DA40FB284 ^[[36mheight=^[[0m10 ^[[36mmodule=^[[0mstate
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3051688Z ^[[90m1:50PM^[[0m ^[[32mINF^[[0m ^[[1mindexed block events^[[0m ^[[36mheight=^[[0m10 ^[[36mmodule=^[[0mtxindex
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3052436Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mTimed out^[[0m ^[[36mdur=^[[0m4992.462092 ^[[36mheight=^[[0m11 ^[[36mmodule=^[[0mconsensus ^[[36mround=^[[0m0 ^[[36mstep=^[[0mRoundStepNewHeight
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3053616Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mreceived proposal^[[0m ^[[36mmodule=^[[0mconsensus ^[[36mproposal=^[[0m"Proposal{11/0 (3107B185507370413F713EC4CDFE8FA82BD51257D6C0198A280F8C4C7ED2D72D:1:57A8C7D4B6A8, -1) 60320D2D9190 @ 2026-12-08T13:51:01.51481291Z}" ^[[36mproposer=^[[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3055203Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mreceived complete proposal block^[[0m ^[[36mhash=^[[0m3107B185507370413F713EC4CDFE8FA82BD51257D6C0198A280F8C4C7ED2D72D ^[[36mheight=^[[0m11 ^[[36mmodule=^[[0mconsensus
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3056394Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mfinalizing commit of block^[[0m ^[[36mhash=^[[0m3107B185507370413F713EC4CDFE8FA82BD51257D6C0198A280F8C4C7ED2D72D ^[[36mheight=^[[0m11 ^[[36mmodule=^[[0mconsensus ^[[36mnum_txs=^[[0m1 ^[[36mroot=^[[0mA3D5D358B8E31B7B695C6F5DB9FAA12BFE71297EA113851EC5E5FF7C2AB1A8C7
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3057791Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mfinalized block^[[0m ^[[36mblock_app_hash=^[[0m75964D3CF15735067F3ED582F8C25DDDF8A49D9A35C1849C5FF999F4501BA4FA ^[[36mheight=^[[0m11 ^[[36mmodule=^[[0mstate ^[[36mnum_txs_res=^[[0m1 ^[[36mnum_val_updates=^[[0m0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3058852Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mexecuted block^[[0m ^[[36mapp_hash=^[[0m75964D3CF15735067F3ED582F8C25DDDF8A49D9A35C1849C5FF999F4501BA4FA ^[[36mheight=^[[0m11 ^[[36mmodule=^[[0mstate
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3059727Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mcommitted state^[[0m ^[[36mblock_app_hash=^[[0mA3D5D358B8E31B7B695C6F5DB9FAA12BFE71297EA113851EC5E5FF7C2AB1A8C7 ^[[36mheight=^[[0m11 ^[[36mmodule=^[[0mstate
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3060388Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mindexed block events^[[0m ^[[36mheight=^[[0m11 ^[[36mmodule=^[[0mtxindex
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3061099Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mEnsure peers^[[0m ^[[36mmodule=^[[0mpex ^[[36mnumDialing=^[[0m0 ^[[36mnumInPeers=^[[0m0 ^[[36mnumOutPeers=^[[0m0 ^[[36mnumToDial=^[[0m10
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3061699Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mNo addresses to dial. Falling back to seeds^[[0m ^[[36mmodule=^[[0mpex
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3062346Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mTimed out^[[0m ^[[36mdur=^[[0m4993.629161 ^[[36mheight=^[[0m12 ^[[36mmodule=^[[0mconsensus ^[[36mround=^[[0m0 ^[[36mstep=^[[0mRoundStepNewHeight
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3063618Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mreceived proposal^[[0m ^[[36mmodule=^[[0mconsensus ^[[36mproposal=^[[0m"Proposal{12/0 (2AC19E1B7701365247DFCD0F40751FAF88AA6081DB3572A0DCA341B56F9DB9D6:1:267CBFFA6291, -1) 6A8FB5002295 @ 2026-12-08T13:51:06.523692053Z}" ^[[36mproposer=^[[0m79FCDD17BF91E155361B646F4509AFDD04998CC7
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3064989Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mreceived complete proposal block^[[0m ^[[36mhash=^[[0m2AC19E1B7701365247DFCD0F40751FAF88AA6081DB3572A0DCA341B56F9DB9D6 ^[[36mheight=^[[0m12 ^[[36mmodule=^[[0mconsensus
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3066250Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mfinalizing commit of block^[[0m ^[[36mhash=^[[0m2AC19E1B7701365247DFCD0F40751FAF88AA6081DB3572A0DCA341B56F9DB9D6 ^[[36mheight=^[[0m12 ^[[36mmodule=^[[0mconsensus ^[[36mnum_txs=^[[0m1 ^[[36mroot=^[[0m75964D3CF15735067F3ED582F8C25DDDF8A49D9A35C1849C5FF999F4501BA4FA
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3067726Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mfinalized block^[[0m ^[[36mblock_app_hash=^[[0m8A62428D97CC1DFFA0066C9C8B2CF54813475078DE9D3659305CDB2122191B9C ^[[36mheight=^[[0m12 ^[[36mmodule=^[[0mstate ^[[36mnum_txs_res=^[[0m1 ^[[36mnum_val_updates=^[[0m0
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3068930Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mexecuted block^[[0m ^[[36mapp_hash=^[[0m8A62428D97CC1DFFA0066C9C8B2CF54813475078DE9D3659305CDB2122191B9C ^[[36mheight=^[[0m12 ^[[36mmodule=^[[0mstate
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3069930Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mcommitted state^[[0m ^[[36mblock_app_hash=^[[0m75964D3CF15735067F3ED582F8C25DDDF8A49D9A35C1849C5FF999F4501BA4FA ^[[36mheight=^[[0m12 ^[[36mmodule=^[[0mstate
+Single-node fetchd chain (image v0.15.2-rc0)	Run chain PoC	2026-12-08T13:51:07.3070579Z ^[[90m1:51PM^[[0m ^[[32mINF^[[0m ^[[1mindexed block events^[[0m ^[[36mheight=^[[0m12 ^[[36mmodule=^[[0mtxindex
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	﻿2026-12-08T13:51:07.3131860Z ##[group]Run actions/upload-artifact@v4
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.3132152Z with:
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.3132399Z   name: chain-test-results
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.3132717Z   path: results.jsonl
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	node.log
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	version-long.txt
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	wasm-params.json
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.3133071Z   if-no-files-found: warn
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.3133336Z   compression-level: 6
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.3133580Z   overwrite: false
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.3133820Z   include-hidden-files: false
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.3134071Z env:
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.3134307Z   MAX_SIZE: L
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.3134527Z ##[endgroup]
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.4415067Z (node:3348) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.4415743Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.4487073Z Multiple search paths detected. Calculating the least common ancestor of all paths
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.4490273Z The least common ancestor is /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08. This will be the root directory of the artifact
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.4491463Z With the provided path, there will be 4 files uploaded
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.4492661Z Artifact name is valid!
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.4493121Z Root directory input is valid!
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.7352596Z Beginning upload of artifact content to blob storage
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.7608112Z (node:3348) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:07.9577445Z Uploaded bytes 6882
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:08.0084177Z Finished uploading artifact content to blob storage!
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:08.0085249Z SHA256 digest of uploaded artifact zip is ee1cea3221375cfbbd1a85377291f31448434349bb9c9e5a4d8dde7ca843fa17
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:08.0086421Z Finalizing artifact upload
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:08.3950150Z Artifact chain-test-results.zip successfully finalized. Artifact ID 16173008022
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:08.3951559Z Artifact chain-test-results has been successfully uploaded! Final size is 6882 bytes. Artifact ID is 16173008022
+Single-node fetchd chain (image v0.15.2-rc0)	Upload chain results	2026-12-08T13:51:08.3957572Z Artifact download URL: https://github.com/solpret/fetchd-hfd01-poc-2026-12-08/actions/runs/48074424307/artifacts/16173008022
+Single-node fetchd chain (image v0.15.2-rc0)	Post Run actions/checkout@v4	﻿2026-12-08T13:51:08.4155430Z Post job cleanup.
+Single-node fetchd chain (image v0.15.2-rc0)	Post Run actions/checkout@v4	2026-12-08T13:51:08.4816022Z [command]/usr/bin/git version
+Single-node fetchd chain (image v0.15.2-rc0)	Post Run actions/checkout@v4	2026-12-08T13:51:08.4843702Z git version 2.56.1
+Single-node fetchd chain (image v0.15.2-rc0)	Post Run actions/checkout@v4	2026-12-08T13:51:08.4869971Z Temporarily overriding HOME='/home/runner/work/_temp/f9b99d12-caa1-4f67-aee0-c3aaa5a5d070' before making global git config changes
+Single-node fetchd chain (image v0.15.2-rc0)	Post Run actions/checkout@v4	2026-12-08T13:51:08.4871213Z Adding repository directory to the temporary git global config as a safe directory
+Single-node fetchd chain (image v0.15.2-rc0)	Post Run actions/checkout@v4	2026-12-08T13:51:08.4874531Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08
+Single-node fetchd chain (image v0.15.2-rc0)	Post Run actions/checkout@v4	2026-12-08T13:51:08.4908074Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Single-node fetchd chain (image v0.15.2-rc0)	Post Run actions/checkout@v4	2026-12-08T13:51:08.4936076Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Single-node fetchd chain (image v0.15.2-rc0)	Post Run actions/checkout@v4	2026-12-08T13:51:08.5153894Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Single-node fetchd chain (image v0.15.2-rc0)	Post Run actions/checkout@v4	2026-12-08T13:51:08.5172407Z http.https://github.com/.extraheader
+Single-node fetchd chain (image v0.15.2-rc0)	Post Run actions/checkout@v4	2026-12-08T13:51:08.5180860Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Single-node fetchd chain (image v0.15.2-rc0)	Post Run actions/checkout@v4	2026-12-08T13:51:08.5210478Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Single-node fetchd chain (image v0.15.2-rc0)	Post Run actions/checkout@v4	2026-12-08T13:51:08.5420521Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Single-node fetchd chain (image v0.15.2-rc0)	Post Run actions/checkout@v4	2026-12-08T13:51:08.5450272Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Single-node fetchd chain (image v0.15.2-rc0)	Complete job	﻿2026-12-08T13:51:08.5773528Z Cleaning up orphan processes
+Single-node fetchd chain (image v0.15.2-rc0)	Complete job	2026-12-08T13:51:08.6100697Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	﻿2026-12-08T13:49:56.3132534Z Current runner version: '2.338.2'
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3160078Z ##[group]Runner Image Provisioner
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3160918Z Hosted Compute Agent
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3161450Z Version: 20261111.635
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3162122Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3162860Z Build Date: 2026-11-11T01:49:01Z
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3163548Z Worker ID: {0d390085-4f07-41d7-8533-147f2c1b1d4c}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3164286Z Region: us-east-1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3164801Z Cloud: AWS
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3165338Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3167128Z ##[group]Operating System
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3167904Z Ubuntu
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3168436Z 26.04.1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3169023Z LTS
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3169531Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3170084Z ##[group]Runner Image
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3170733Z Image: ubuntu-26.04
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3171302Z Version: 20261129.15.1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3172238Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3173873Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3174839Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3176068Z ##[group]GITHUB_TOKEN Permissions
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3178810Z Contents: read
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3179472Z Metadata: read
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3180066Z Packages: read
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3180621Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3183190Z Secret source: Actions
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3184139Z Cache mode: write
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3185036Z Prepare workflow directory
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3526204Z Prepare all required actions
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.3604231Z Getting action download info
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:56.5677394Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:58.3644417Z Download action repository 'dtolnay/rust-toolchain@stable' (SHA:39008827e6b4319a349e9a42dfc90579dd25f1ca)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:58.4595077Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Set up job	2026-12-08T13:49:58.7603912Z Complete job name: Singlepass compile bench (7.5.0 vs 7.6.0)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	﻿2026-12-08T13:49:58.8310795Z ##[group]Run actions/checkout@v4
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8311533Z with:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8312061Z   repository: solpret/fetchd-hfd01-poc-2026-12-08
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8315657Z   token: ***
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8316063Z   ssh-strict: true
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8316816Z   ssh-user: git
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8317329Z   persist-credentials: true
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8317790Z   clean: true
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8318257Z   sparse-checkout-cone-mode: true
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8318739Z   fetch-depth: 1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8319137Z   fetch-tags: false
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8319579Z   show-progress: true
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8320019Z   lfs: false
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8320426Z   submodules: false
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8320862Z   set-safe-directory: true
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8321335Z   allow-unsafe-pr-checkout: false
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:49:58.8322012Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:00.9731611Z Syncing repository: solpret/fetchd-hfd01-poc-2026-12-08
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:00.9733110Z ##[group]Getting Git version info
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:00.9733872Z Working directory is '/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08'
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:00.9735204Z [command]/usr/bin/git version
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:00.9735555Z git version 2.56.1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:00.9736895Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:00.9741693Z Temporarily overriding HOME='/home/runner/work/_temp/6cd486c2-2c6c-4d98-a9da-68dec76440ed' before making global git config changes
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:00.9742543Z Adding repository directory to the temporary git global config as a safe directory
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:00.9743268Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0149398Z Deleting the contents of '/home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08'
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0181281Z ##[group]Initializing the repository
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0186009Z [command]/usr/bin/git init /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0917865Z hint: Using 'master' as the name for the initial branch. This default branch name
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0918655Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0919453Z hint: to use in all of your new repositories, which will suppress this warning,
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0919905Z hint: call:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0920192Z hint:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0920548Z hint: 	git config --global init.defaultBranch <name>
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0920892Z hint:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0921240Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0921716Z hint: 'development'. The just-created branch can be renamed via this command:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0922140Z hint:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0922406Z hint: 	git branch -m <name>
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0922676Z hint:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0923118Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0934196Z Initialized empty Git repository in /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08/.git/
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0942821Z [command]/usr/bin/git remote add origin https://github.com/solpret/fetchd-hfd01-poc-2026-12-08
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0996427Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0997262Z ##[group]Disabling automatic garbage collection
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.0997995Z [command]/usr/bin/git config --local gc.auto 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.1020387Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.1020983Z ##[group]Setting up auth
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.1025092Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.1048827Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.4212647Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.4248067Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.4418823Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.4442888Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.4618259Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.4644099Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.4644731Z ##[group]Fetching the repository
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.4650266Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +54b0b822162ac59deab240bc4b66f1006028b30e:refs/remotes/origin/main
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.9689285Z From https://github.com/solpret/fetchd-hfd01-poc-2026-12-08
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.9689857Z  * [new ref]         54b0b822162ac59deab240bc4b66f1006028b30e -> origin/main
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.9693032Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.9693569Z ##[group]Determining the checkout info
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.9700782Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.9707084Z [command]/usr/bin/git sparse-checkout disable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.9774191Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.9776661Z ##[group]Checking out the ref
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.9777406Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.9850756Z Switched to a new branch 'main'
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.9857557Z branch 'main' set up to track 'origin/main'.
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.9861505Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.9916898Z [command]/usr/bin/git log -1 --format=%H
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run actions/checkout@v4	2026-12-08T13:50:01.9917289Z 54b0b822162ac59deab240bc4b66f1006028b30e
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	﻿2026-12-08T13:50:02.0172937Z ##[group]Run dtolnay/rust-toolchain@stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0173246Z with:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0173489Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0173739Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0240116Z ##[start-action display=Parse toolchain version;id=__dtolnay_rust-toolchain.parse]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0287366Z ##[group]Run if [[ -z $toolchain ]]; then
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0287765Z ^[[36;1mif [[ -z $toolchain ]]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0288311Z ^[[36;1m  # GitHub does not enforce `required: true` inputs itself. https://github.com/actions/runner/issues/1070^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0288845Z ^[[36;1m  echo "'toolchain' is a required input" >&2^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0289134Z ^[[36;1m  exit 1^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0289459Z ^[[36;1melif [[ $toolchain =~ ^stable' '[0-9]+' '(year|month|week|day)s?' 'ago$ ]]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0289837Z ^[[36;1m  if [[ Linux == macOS ]]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0290292Z ^[[36;1m    echo "toolchain=1.$((($(date -v-$(sed 's/stable \([0-9]*\) \(.\).*/\1\2/' <<< $toolchain) +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0290851Z ^[[36;1m  else^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0291216Z ^[[36;1m    echo "toolchain=1.$((($(date --date "${toolchain#stable }" +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0291602Z ^[[36;1m  fi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0291913Z ^[[36;1melif [[ $toolchain =~ ^stable' 'minus' '[0-9]+' 'releases?$ ]]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0292418Z ^[[36;1m  echo "toolchain=1.$((($(date +%s)/60/60/24-16569)/7/6-${toolchain//[^0-9]/}))" >> $GITHUB_OUTPUT^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0292834Z ^[[36;1melif [[ $toolchain =~ ^1\.[0-9]+$ ]]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0293376Z ^[[36;1m  echo "toolchain=1.$((i=${toolchain#1.}, c=($(date +%s)/60/60/24-16569)/7/6, i+9*i*(10*i<=c)+90*i*(100*i<=c)))" >> $GITHUB_OUTPUT^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0293841Z ^[[36;1melse^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0294085Z ^[[36;1m  delimiter=EOF^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0294388Z ^[[36;1m  while [[ $toolchain == *$delimiter* ]]; do delimiter+=_; done^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0294846Z ^[[36;1m  printf 'toolchain<<%s\n%s\n%s\n' "$delimiter" "$toolchain" "$delimiter" >> $GITHUB_OUTPUT^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0295248Z ^[[36;1mfi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0318257Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0318662Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0318877Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0319107Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0400859Z ##[end-action id=__dtolnay_rust-toolchain.parse;outcome=success;conclusion=success;duration_ms=15]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0404542Z ##[start-action display=Set $CARGO_HOME;id=__dtolnay_rust-toolchain.__run]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0430288Z ##[group]Run echo CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0430725Z ^[[36;1mecho CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0446385Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0446732Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0485358Z ##[end-action id=__dtolnay_rust-toolchain.__run;outcome=success;conclusion=success;duration_ms=8]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0487710Z ##[start-action display=Install rustup if needed;id=__dtolnay_rust-toolchain.__run_2]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0508329Z ##[group]Run if ! command -v rustup &>/dev/null; then
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0508720Z ^[[36;1mif ! command -v rustup &>/dev/null; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0509322Z ^[[36;1m  curl --proto '=https' --tlsv1.2 --retry 10 --retry-connrefused --location --silent --show-error --fail https://sh.rustup.rs | sh -s -- --default-toolchain none -y^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0509911Z ^[[36;1m  echo "$CARGO_HOME/bin" >> $GITHUB_PATH^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0510203Z ^[[36;1mfi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0524447Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0524898Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0525135Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0525375Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0561914Z ##[end-action id=__dtolnay_rust-toolchain.__run_2;outcome=success;conclusion=success;duration_ms=7]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0564242Z ##[start-action display=Install rustup if needed on windows;id=__dtolnay_rust-toolchain.__run_3]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0570604Z ##[end-action id=__dtolnay_rust-toolchain.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0581716Z ##[start-action display=rustup toolchain install stable;id=__dtolnay_rust-toolchain.__run_4]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0596947Z ##[group]Run set -f  # split targets and components on commas and whitespace, without glob expansion
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0597521Z ^[[36;1mset -f  # split targets and components on commas and whitespace, without glob expansion^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0597972Z ^[[36;1mflags=()^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0598244Z ^[[36;1mfor t in ${targets//,/ }; do flags+=(--target "$t"); done^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0598591Z ^[[36;1mfor c in ${components//,/ }; do flags+=(--component "$c"); done^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0599072Z ^[[36;1mif [[ $toolchain == nightly && -n $components ]]; then flags+=(--allow-downgrade); fi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0599453Z ^[[36;1mlog=$(mktemp)^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0599724Z ^[[36;1mtrap 'rm -f "$log"' EXIT^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0599985Z ^[[36;1mfor attempt in 1 2 3 4 5; do^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0600444Z ^[[36;1m  if rustup toolchain install "$toolchain" "${flags[@]}" --profile minimal --no-self-update --force-non-host 2>&1 | tee "$log"; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0600926Z ^[[36;1m    break^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0601141Z ^[[36;1m  else^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0601358Z ^[[36;1m    status=$?^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0601630Z ^[[36;1m  fi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0601899Z ^[[36;1m  if [[ $attempt == 5 ]] || ! grep -Fq 'checksum failed for ' "$log" \^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0602384Z ^[[36;1m      || ! grep -Fq 'this is likely due to an ongoing update of the official release server' "$log"; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0602779Z ^[[36;1m    exit "$status"^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0603028Z ^[[36;1m  fi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0603357Z ^[[36;1m  echo "Retrying rustup toolchain install in 30 seconds (retry $attempt of 4)" >&2^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0603730Z ^[[36;1m  sleep 30^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0603954Z ^[[36;1mdone^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0617739Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0618072Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0618317Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0618590Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0618808Z   targets: 
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0619075Z   components: 
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0619303Z   RUSTUP_PERMIT_COPY_RENAME: 1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:02.0619546Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.2384732Z info: syncing channel updates for stable-x86_64-unknown-linux-gnu
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.4798997Z 
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.4861393Z   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.1 (20ddd0171 2026-11-25)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.4861779Z 
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.4896615Z ##[end-action id=__dtolnay_rust-toolchain.__run_4;outcome=success;conclusion=success;duration_ms=3431]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.4902417Z ##[start-action display=rustup default stable;id=__dtolnay_rust-toolchain.__run_5]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.4917717Z ##[group]Run rustup default "$toolchain" --force-non-host
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.4918112Z ^[[36;1mrustup default "$toolchain" --force-non-host^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.4935427Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.4935744Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.4935973Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.4936391Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.4936658Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5004326Z info: using existing install for stable-x86_64-unknown-linux-gnu
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5011140Z info: default toolchain set to stable-x86_64-unknown-linux-gnu
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5011455Z 
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5070892Z   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.1 (20ddd0171 2026-11-25)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5071215Z 
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5083701Z ##[end-action id=__dtolnay_rust-toolchain.__run_5;outcome=success;conclusion=success;duration_ms=18]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5087319Z ##[start-action display=Create cachekey;id=__dtolnay_rust-toolchain.rustc-version]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5101584Z ##[group]Run DATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5102295Z ^[[36;1mDATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5102834Z ^[[36;1mHASH=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-hash: //p')^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5103323Z ^[[36;1mecho "cachekey=$(echo $DATE$HASH | head -c12)" >> $GITHUB_OUTPUT^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5119246Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5119628Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5119854Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5120119Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5120336Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5667385Z ##[end-action id=__dtolnay_rust-toolchain.rustc-version;outcome=success;conclusion=success;duration_ms=57]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5669971Z ##[start-action display=Disable incremental compilation;id=__dtolnay_rust-toolchain.__run_6]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5684455Z ##[group]Run if [ -z "${CARGO_INCREMENTAL+set}" ]; then
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5684906Z ^[[36;1mif [ -z "${CARGO_INCREMENTAL+set}" ]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5685214Z ^[[36;1m  echo CARGO_INCREMENTAL=0 >> $GITHUB_ENV^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5685482Z ^[[36;1mfi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5703554Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5703906Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5704158Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5704392Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5741214Z ##[end-action id=__dtolnay_rust-toolchain.__run_6;outcome=success;conclusion=success;duration_ms=7]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5743404Z ##[start-action display=Enable colors in Cargo output;id=__dtolnay_rust-toolchain.__run_7]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5757028Z ##[group]Run if [ -z "${CARGO_TERM_COLOR+set}" ]; then
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5757388Z ^[[36;1mif [ -z "${CARGO_TERM_COLOR+set}" ]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5757773Z ^[[36;1m  echo CARGO_TERM_COLOR=always >> $GITHUB_ENV^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5758062Z ^[[36;1mfi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5771850Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5772186Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5772426Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5772708Z   CARGO_INCREMENTAL: 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5772950Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5806794Z ##[end-action id=__dtolnay_rust-toolchain.__run_7;outcome=success;conclusion=success;duration_ms=6]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5809821Z ##[start-action display=Enable Cargo sparse registry;id=__dtolnay_rust-toolchain.__run_8]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5824046Z ##[group]Run # implemented in 1.66, stabilized in 1.68, made default in 1.70
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5824534Z ^[[36;1m# implemented in 1.66, stabilized in 1.68, made default in 1.70^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5825101Z ^[[36;1mif [ -z "${CARGO_REGISTRIES_CRATES_IO_PROTOCOL+set}" -o -f "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol ]; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5825768Z ^[[36;1m  if rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[89]\.'; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5826647Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5827331Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=sparse >> $GITHUB_ENV^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5827792Z ^[[36;1m  elif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[67]\.'; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5828304Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5828752Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git >> $GITHUB_ENV^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5829089Z ^[[36;1m  fi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5829309Z ^[[36;1mfi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5842500Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5842951Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5843207Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5843706Z   CARGO_INCREMENTAL: 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5843974Z   CARGO_TERM_COLOR: always
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5844253Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.5844480Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6059857Z ##[end-action id=__dtolnay_rust-toolchain.__run_8;outcome=success;conclusion=success;duration_ms=24]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6063080Z ##[start-action display=Work around spurious network errors in curl 8.0;id=__dtolnay_rust-toolchain.__run_9]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6075597Z ##[group]Run # https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6076401Z ^[[36;1m# https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6076908Z ^[[36;1mif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.7[01]\.'; then^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6077351Z ^[[36;1m  echo CARGO_HTTP_MULTIPLEXING=false >> $GITHUB_ENV^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6077637Z ^[[36;1mfi^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6091404Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6091709Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6092032Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6092289Z   CARGO_INCREMENTAL: 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6092530Z   CARGO_TERM_COLOR: always
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6092787Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6092988Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6212648Z ##[end-action id=__dtolnay_rust-toolchain.__run_9;outcome=success;conclusion=success;duration_ms=14]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6216784Z ##[start-action display=rustc +stable --version --verbose;id=__dtolnay_rust-toolchain.__run_10]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6229187Z ##[group]Run rustc +"$toolchain" --version --verbose
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6229563Z ^[[36;1mrustc +"$toolchain" --version --verbose^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6243024Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6243335Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6243568Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6243824Z   CARGO_INCREMENTAL: 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6244059Z   CARGO_TERM_COLOR: always
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6244346Z   toolchain: stable
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6244612Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6345805Z rustc 1.100.1 (20ddd0171 2026-11-25)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6346394Z binary: rustc
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6346754Z commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6347159Z commit-date: 2026-11-25
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6347481Z host: x86_64-unknown-linux-gnu
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6347793Z release: 1.100.1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6348054Z LLVM version: 23.1.5
+Singlepass compile bench (7.5.0 vs 7.6.0)	Install Rust	2026-12-08T13:50:05.6358475Z ##[end-action id=__dtolnay_rust-toolchain.__run_10;outcome=success;conclusion=success;duration_ms=14]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	﻿2026-12-08T13:50:05.6404525Z ##[group]Run python3 gen_wasm.py
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6404824Z ^[[36;1mpython3 gen_wasm.py^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6405249Z ^[[36;1mgit diff --exit-code -- modules/ || (echo "ERROR: regenerated modules differ from committed ones"; exit 1)^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6419524Z shell: /usr/bin/bash -e {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6419850Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6420076Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6420339Z   CARGO_INCREMENTAL: 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6420602Z   CARGO_TERM_COLOR: always
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6420882Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6766502Z baseline.wasm: 107 bytes sha256=5403d1cd5cedca3d... D=0 N=0 ends=0 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6767393Z A-S.wasm: 1645 bytes sha256=e423baf123170af0... D=256 N=256 ends=256 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6767858Z B-S.wasm: 1645 bytes sha256=89ff50a3aec90e3e... D=256 N=256 ends=256 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6768396Z C-S.wasm: 2413 bytes sha256=b606d524c5d73d82... D=256 N=256 ends=256 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6768869Z A-M.wasm: 15469 bytes sha256=bcd41da6a6af6e64... D=1024 N=4096 ends=4096 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6769500Z B-M.wasm: 15469 bytes sha256=5acd743d7ccfd606... D=1024 N=4096 ends=4096 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6769971Z C-M.wasm: 27759 bytes sha256=adc21679578b77b2... D=1024 N=4096 ends=4096 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6770351Z A-L.wasm: 55407 bytes sha256=69cd382220dbaa33... D=2048 N=16384 ends=16384 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6770934Z B-L.wasm: 55407 bytes sha256=8780faa78bd2bc0b... D=2048 N=16384 ends=16384 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6771357Z C-L.wasm: 104559 bytes sha256=c0fb7f80c13d947b... D=2048 N=16384 ends=16384 OK
+Singlepass compile bench (7.5.0 vs 7.6.0)	Regenerate modules (determinism check)	2026-12-08T13:50:05.6771702Z wrote 10 modules + manifest.json
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	﻿2026-12-08T13:50:05.6857888Z ##[group]Run bash run_bench.sh
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:50:05.6858159Z ^[[36;1mbash run_bench.sh^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:50:05.6874054Z shell: /usr/bin/bash -e {0}
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:50:05.6874332Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:50:05.6874547Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:50:05.6874831Z   CARGO_INCREMENTAL: 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:50:05.6875076Z   CARGO_TERM_COLOR: always
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:50:05.6875302Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:50:05.6939247Z === wasmer-compiler-singlepass 7.5.0 ===
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4924961Z BENCH 7.5.0 FAILED (build or run error)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4967663Z ^[[1m^[[94m 12^[[0m ^[[1m^[[94m|^[[0m     let store = Store::new(compiler);
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4968498Z     ^[[1m^[[94m|^[[0m                 ^[[1m^[[94m----------^[[0m ^[[1m^[[91m^^^^^^^^^[[0m ^[[1m^[[91mthe trait `From<Singlepass>` is not implemented for `wasmer::Engine`^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4969111Z     ^[[1m^[[94m|^[[0m                 ^[[1m^[[94m|^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4969528Z     ^[[1m^[[94m|^[[0m                 ^[[1m^[[94mrequired by a bound introduced by this call^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4970031Z     ^[[1m^[[94m|^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4970368Z ^[[1m^[[96mhelp^[[0m: `wasmer::Engine` implements trait `From<T>`
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4970990Z    ^[[1m^[[94m--> ^[[0m/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmer-7.5.0/src/backend/sys/entities/engine.rs:234:1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4971546Z     ^[[1m^[[94m|^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4971874Z ^[[1m^[[94m234^[[0m ^[[1m^[[94m|^[[0m impl From<Engine> for crate::Engine {
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4972373Z     ^[[1m^[[94m|^[[0m ^[[1m^[[96m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m ^[[1m^[[96m`From<wasmer::sys::engine::Engine>`^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4972737Z ^[[1m^[[94m...^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4973073Z ^[[1m^[[94m243^[[0m ^[[1m^[[94m|^[[0m impl From<&Engine> for crate::Engine {
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4973558Z     ^[[1m^[[94m|^[[0m ^[[1m^[[96m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m ^[[1m^[[96m`From<&wasmer::sys::engine::Engine>`^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4973931Z ^[[1m^[[94m...^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4974288Z ^[[1m^[[94m252^[[0m ^[[1m^[[94m|^[[0m impl From<EngineBuilder> for crate::Engine {
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4974759Z     ^[[1m^[[94m|^[[0m ^[[1m^[[96m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m ^[[1m^[[96m`From<EngineBuilder>`^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4975100Z ^[[1m^[[94m...^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4975520Z ^[[1m^[[94m262^[[0m ^[[1m^[[94m|^[[0m impl From<wasmer_compiler_cranelift::Cranelift> for crate::Engine {
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4976084Z     ^[[1m^[[94m|^[[0m ^[[1m^[[96m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m ^[[1m^[[96m`From<wasmer::sys::Cranelift>`^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4976808Z     ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: required for `Singlepass` to implement `Into<wasmer::Engine>`
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4977278Z ^[[1m^[[92mnote^[[0m: required by a bound in `wasmer::Store::new`
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4977868Z    ^[[1m^[[94m--> ^[[0m/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmer-7.5.0/src/entities/store/mod.rs:61:29
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4978369Z     ^[[1m^[[94m|^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4978634Z ^[[1m^[[94m 59^[[0m ^[[1m^[[94m|^[[0m impl Store {
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4979053Z ^[[1m^[[94m 60^[[0m ^[[1m^[[94m|^[[0m     /// Creates a new `Store` with a specific [`Engine`].
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4979501Z ^[[1m^[[94m 61^[[0m ^[[1m^[[94m|^[[0m     pub fn new(engine: impl Into<Engine>) -> Self {
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4980007Z     ^[[1m^[[94m|^[[0m                             ^[[1m^[[92m^^^^^^^^^^^^^[[0m ^[[1m^[[92mrequired by this bound in `Store::new`^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4980307Z 
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4980532Z ^[[1mFor more information about this error, try `rustc --explain E0277`.^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4981073Z ^[[1m^[[91merror^[[0m: could not compile `wasmer-bench` (bin "wasmer-bench") due to 1 previous error
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:53:14.4983969Z === wasmer-compiler-singlepass 7.6.0 ===
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9640459Z BENCH 7.6.0 FAILED (build or run error)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9664082Z ^[[1m^[[94m 12^[[0m ^[[1m^[[94m|^[[0m     let store = Store::new(compiler);
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9665074Z     ^[[1m^[[94m|^[[0m                 ^[[1m^[[94m----------^[[0m ^[[1m^[[91m^^^^^^^^^[[0m ^[[1m^[[91mthe trait `From<Singlepass>` is not implemented for `wasmer::Engine`^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9666113Z     ^[[1m^[[94m|^[[0m                 ^[[1m^[[94m|^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9666727Z     ^[[1m^[[94m|^[[0m                 ^[[1m^[[94mrequired by a bound introduced by this call^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9667115Z     ^[[1m^[[94m|^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9667519Z ^[[1m^[[96mhelp^[[0m: `wasmer::Engine` implements trait `From<T>`
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9668160Z    ^[[1m^[[94m--> ^[[0m/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmer-7.6.0/src/backend/sys/entities/engine.rs:234:1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9668675Z     ^[[1m^[[94m|^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9669033Z ^[[1m^[[94m234^[[0m ^[[1m^[[94m|^[[0m impl From<Engine> for crate::Engine {
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9669528Z     ^[[1m^[[94m|^[[0m ^[[1m^[[96m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m ^[[1m^[[96m`From<wasmer::sys::engine::Engine>`^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9669863Z ^[[1m^[[94m...^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9670219Z ^[[1m^[[94m243^[[0m ^[[1m^[[94m|^[[0m impl From<&Engine> for crate::Engine {
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9670687Z     ^[[1m^[[94m|^[[0m ^[[1m^[[96m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m ^[[1m^[[96m`From<&wasmer::sys::engine::Engine>`^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9671040Z ^[[1m^[[94m...^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9671434Z ^[[1m^[[94m252^[[0m ^[[1m^[[94m|^[[0m impl From<EngineBuilder> for crate::Engine {
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9671860Z     ^[[1m^[[94m|^[[0m ^[[1m^[[96m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m ^[[1m^[[96m`From<EngineBuilder>`^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9672220Z ^[[1m^[[94m...^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9672612Z ^[[1m^[[94m262^[[0m ^[[1m^[[94m|^[[0m impl From<wasmer_compiler_cranelift::Cranelift> for crate::Engine {
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9673158Z     ^[[1m^[[94m|^[[0m ^[[1m^[[96m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m ^[[1m^[[96m`From<wasmer::sys::Cranelift>`^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9673704Z     ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: required for `Singlepass` to implement `Into<wasmer::Engine>`
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9674151Z ^[[1m^[[92mnote^[[0m: required by a bound in `wasmer::Store::new`
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9674747Z    ^[[1m^[[94m--> ^[[0m/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmer-7.6.0/src/entities/store/mod.rs:61:29
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9675210Z     ^[[1m^[[94m|^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9675496Z ^[[1m^[[94m 59^[[0m ^[[1m^[[94m|^[[0m impl Store {
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9675887Z ^[[1m^[[94m 60^[[0m ^[[1m^[[94m|^[[0m     /// Creates a new `Store` with a specific [`Engine`].
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9676466Z ^[[1m^[[94m 61^[[0m ^[[1m^[[94m|^[[0m     pub fn new(engine: impl Into<Engine>) -> Self {
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9677010Z     ^[[1m^[[94m|^[[0m                             ^[[1m^[[92m^^^^^^^^^^^^^[[0m ^[[1m^[[92mrequired by this bound in `Store::new`^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9677281Z 
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9677487Z ^[[1mFor more information about this error, try `rustc --explain E0277`.^[[0m
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9678033Z ^[[1m^[[91merror^[[0m: could not compile `wasmer-bench` (bin "wasmer-bench") due to 1 previous error
+Singlepass compile bench (7.5.0 vs 7.6.0)	Run bench	2026-12-08T13:56:30.9678414Z === SUMMARY ===
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	﻿2026-12-08T13:56:30.9743455Z ##[group]Run actions/upload-artifact@v4
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:30.9743758Z with:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:30.9743982Z   name: wasmer-bench-results
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:30.9744487Z   path: bench-results.jsonl
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	bench/bench-7.5.0.jsonl
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	bench/bench-7.6.0.jsonl
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	bench/bench75/cargo-stderr.txt
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	bench/bench76/cargo-stderr.txt
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:30.9744972Z   if-no-files-found: warn
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:30.9745222Z   compression-level: 6
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:30.9745450Z   overwrite: false
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:30.9745709Z   include-hidden-files: false
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:30.9745970Z env:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:30.9746182Z   CARGO_HOME: /home/runner/.cargo
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:30.9747220Z   CARGO_INCREMENTAL: 0
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:30.9747459Z   CARGO_TERM_COLOR: always
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:30.9747677Z ##[endgroup]
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.1069092Z (node:11058) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.1070041Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.1139517Z Multiple search paths detected. Calculating the least common ancestor of all paths
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.1142111Z The least common ancestor is /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08. This will be the root directory of the artifact
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.1143032Z With the provided path, there will be 5 files uploaded
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.1147270Z Artifact name is valid!
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.1147723Z Root directory input is valid!
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.3956701Z Beginning upload of artifact content to blob storage
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.4186543Z (node:11058) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.4620076Z Uploaded bytes 2172
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.4900596Z Finished uploading artifact content to blob storage!
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.4901423Z SHA256 digest of uploaded artifact zip is 8095c1cb20d193d8c3a9b0f967a0d67ca81ffcab458664ae80299f50a6eafd90
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.4902416Z Finalizing artifact upload
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.8467084Z Artifact wasmer-bench-results.zip successfully finalized. Artifact ID 16174483013
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.8467770Z Artifact wasmer-bench-results has been successfully uploaded! Final size is 2172 bytes. Artifact ID is 16174483013
+Singlepass compile bench (7.5.0 vs 7.6.0)	Upload bench results	2026-12-08T13:56:31.8471631Z Artifact download URL: https://github.com/solpret/fetchd-hfd01-poc-2026-12-08/actions/runs/48074424307/artifacts/16174483013
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	﻿2026-12-08T13:56:31.8630154Z Post job cleanup.
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:56:31.9323692Z [command]/usr/bin/git version
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:56:31.9357008Z git version 2.56.1
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:56:31.9383003Z Temporarily overriding HOME='/home/runner/work/_temp/795e2710-31f3-4951-b834-6934c461b58a' before making global git config changes
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:56:31.9384031Z Adding repository directory to the temporary git global config as a safe directory
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:56:31.9387735Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/fetchd-hfd01-poc-2026-12-08/fetchd-hfd01-poc-2026-12-08
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:56:31.9419576Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:56:31.9447312Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:56:31.9668167Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:56:31.9688387Z http.https://github.com/.extraheader
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:56:31.9700233Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:56:31.9728856Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:56:31.9940055Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Singlepass compile bench (7.5.0 vs 7.6.0)	Post Run actions/checkout@v4	2026-12-08T13:56:31.9965547Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Singlepass compile bench (7.5.0 vs 7.6.0)	Complete job	﻿2026-12-08T13:56:32.0296000Z Cleaning up orphan processes
+Singlepass compile bench (7.5.0 vs 7.6.0)	Complete job	2026-12-08T13:56:32.0576630Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
